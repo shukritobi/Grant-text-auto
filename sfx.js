@@ -98,7 +98,7 @@ function installSoundBank(){
  group.append(toggle,pick,test);$("sound").parentNode.append(group);paint();
  const oldToggle=toggleSound;toggleSound=()=>{oldToggle();if(!enabled&&typeof speechSynthesis!=="undefined")speechSynthesis.cancel();try{localStorage.setItem("gtxta-sfx",enabled?"on":"off")}catch(e){}};
  $("sound").onclick=toggleSound;
- document.addEventListener("click",()=>{if(!$("intro").hidden)return;try{const p=localStorage.getItem("gtxta-sfx");if(p==="on"&&!enabled){enabled=true;$("sound").textContent="SOUND ON"}}catch(e){}},{once:true});
+ try{if(localStorage.getItem("gtxta-sfx")==="on"){enabled=true;$("sound").textContent="SOUND ON"}}catch(e){};
 }
 function GTX_REACTION(title,body,sound){
  if(!enabled)return;
@@ -107,7 +107,7 @@ function GTX_REACTION(title,body,sound){
  if(t.includes("compromised")||t.includes("went sideways"))k="fuck";
  else if(t.includes("bigfoot is real"))k="whatthehell";
  else if(t.includes("barry"))k="laugh";
- else if(t.includes("dit ch eve".replace(" ",""))||t.includes("sold out your ride-or-die"))k="nooo";
+ else if(t.includes("ditch eve")||t.includes("sold out your ride-or-die"))k="nooo";
  else if(t.includes("score complete"))k="fuckyes";
  else if(t.includes("setup")||t.includes("scam")||t.includes("cops ruin"))k="ohshit";
  else if(t.includes("ending")||t.includes("quiet fortune"))k="hellyeah";
@@ -116,5 +116,19 @@ function GTX_REACTION(title,body,sound){
  else if(sound==="gun")k="go";
  else if(sound==="fail")k="notgood";
  else if(sound==="car")k="letsgo";
- if(k)setTimeout(()=>fx(k),sound==="gun"?950:300);
+ const foley=[];
+ if(/window|glass|diamond|arcade/.test(t))foley.push("glass");
+ if(/phone|message|napkin|text thread/.test(t))foley.push("phone");
+ if(/vault|reserve|keycard|locked drawer/.test(t))foley.push("lockclick","metalhit");
+ if(/chase|pursu|getaway|rolls downhill|flood warning/.test(t))foley.push("brake","tires");
+ if(/crash|rolls down|smash/.test(t))foley.push("crash");
+ if(/bigfoot|hairy bastard|monster|ghost/.test(t))foley.push("heartbeat","gasp");
+ if(/barry|clown|mime|pigeon|spoon|lamp|biscuit|mannequin/.test(t))foley.push("laugh","nervouslaugh");
+ if(/storm|blackout|thunder/.test(t))foley.push("thunder");
+ if(/checkpoint|cops|police/.test(t))foley.push("radiosquawk","alarm");
+ if(/score complete|in the bag|pays you|cash/.test(t))foley.push("cashrustle","success");
+ if(/score compromised|went sideways|injur/.test(t))foley.push("grunt","failsting");
+ if(sound==="gun")foley.push("ricochet","burst","punch","door");
+ if(foley.length)setTimeout(()=>fx(foley[Math.floor(Math.random()*foley.length)]),sound==="gun"?310:130);
+ if(k){const variants={fuck:["fuck","damn","ohshit","notgood"],fuckyes:["fuckyes","hellyeah","jackpot","letsgo"],go:["go","move","down","run"],nooo:["nooo","whatthehell"],notgood:["notgood","damn","idiot"],letsgo:["letsgo","comeon","move"]};const list=variants[k]||[k];const line=(k==="fuckyes"||k==="nooo"||k==="fuck")&&Math.random()<.65?k:list[Math.floor(Math.random()*list.length)];setTimeout(()=>fx(line),sound==="gun"?950:300)}
 }
