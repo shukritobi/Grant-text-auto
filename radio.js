@@ -97,7 +97,7 @@ function installRadio(){
  for(const t of GTA_TRACKS){const o=el("option","",String(t.id+1).padStart(2,"0")+" / "+t.title);o.value=t.id;select.append(o)}
  controls.append(toggle,prev,next,repeat,shuffle,slider,select,label);$("sound").parentNode.append(controls);
  function refresh(){const tr=GTA_TRACKS[prefs.track];toggle.textContent=failed?"RETRY":building?"TUNING...":!prefs.on?"MUSIC OFF":active?"MUSIC ON":"MUSIC ▶";toggle.setAttribute("aria-pressed",String(prefs.on));repeat.textContent=prefs.repeat==="one"?"REPEAT 1":"REPEAT ALL";shuffle.textContent=prefs.shuffle?"SHUFFLE ON":"SHUFFLE";shuffle.setAttribute("aria-pressed",String(prefs.shuffle));slider.value=prefs.volume;select.value=String(prefs.track);label.textContent=failed?"TAP TO RETRY":tr.genre.toUpperCase()+" / "+Math.round(tr.bpm)+" BPM / 3:00";}
- function gain(){if(bus&&ctx)bus.gain.setTargetAtTime(Math.pow(prefs.volume/100,1.3)*.8*(globalThis.GTXDialogueActive?.20:1),ctx.currentTime,.12)}
+ function gain(){if(bus&&ctx)bus.gain.setTargetAtTime(Math.pow(prefs.volume/100,1.3)*.8*(globalThis.GTXDialogueActive ? .20 : 1),ctx.currentTime,.12)}
  globalThis.GTXSetDialogueDucking=()=>gain();
  function stop(keep=true){token++;building=false;if(source&&ctx){const old=source;if(keep)offset=(offset+Math.max(0,ctx.currentTime-started))%(old.buffer?.duration||1);source=null;old.onended=null;try{old.stop()}catch(e){}try{old.disconnect()}catch(e){}}active=false;if(!keep)offset=0;refresh()}
  function generate(index){
