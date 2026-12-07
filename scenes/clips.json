@@ -24,23 +24,83 @@
     {
       "id": "M02-INTRO",
       "file": "scenes/clips/m02-intro.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M02-C1-R",
       "file": "scenes/clips/m02-c1-r.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M02-C2-R",
       "file": "scenes/clips/m02-c2-r.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M02-C3-R",
       "file": "scenes/clips/m02-c3-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M03-INTRO",
+      "file": "scenes/clips/m03-intro.mp4",
       "duration": 10.0
+    },
+    {
+      "id": "M03-C1-S",
+      "file": "scenes/clips/m03-c1-s.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M03-C1-F",
+      "file": "scenes/clips/m03-c1-f.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M03-C2-S",
+      "file": "scenes/clips/m03-c2-s.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M03-C2-F",
+      "file": "scenes/clips/m03-c2-f.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M03-C3-S",
+      "file": "scenes/clips/m03-c3-s.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M04-INTRO",
+      "file": "scenes/clips/m04-intro.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-INTRO",
+      "file": "scenes/clips/m05-intro.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-C2-F",
+      "file": "scenes/clips/m05-c2-f.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M06-INTRO",
+      "file": "scenes/clips/m06-intro.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M06-C3-R",
+      "file": "scenes/clips/m06-c3-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M07-INTRO",
+      "file": "scenes/clips/m07-intro.mp4",
+      "duration": 10
     }
   ],
-  "instructions": "Mission 1 and Mission 2 intro and outcome clips registered. Add additional clips using stable outcome IDs."
+  "instructions": "M01-M02 already deployed; M03-M07 available clips registered. Add further files using stable outcome IDs. Unregistered outcomes use the normal scene fallback."
 }
