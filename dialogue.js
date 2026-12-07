@@ -106,7 +106,7 @@ function installDialogue(){
  const oldSide=sideJob;sideJob=k=>{const count=s.sideCount;oldSide(k);if(s.sideCount!==count){if(k==="rest"&&s.bond>=40)queue("B04");if(k==="bond")queue("B10");if(k==="work")queue("B17")}schedule()};
  // Observe completed encounter history, not mere encounters opened or ignored.
  let lastHistory=s.history.length;
- const observe=()=>{if(s.history.length<lastHistory)lastHistory=0;if(s.history.length>lastHistory){for(const item of s.history.slice(lastHistory)){if(!item.mission.startsWith("ENCOUNTER:")||/walked away/i.test(item.choice))continue;const e=GTA_ENCOUNTERS.find(x=>"ENCOUNTER: "+x.title===item.mission);if(e?.kind==="WEIRD")queue("B13")}lastHistory=s.history.length}};
+ const observe=()=>{if(s.history.length<lastHistory)lastHistory=0;if(s.history.length>lastHistory){for(const item of s.history.slice(lastHistory)){if(!item.mission.startsWith("ENCOUNTER:")||/walked away/i.test(item.choice))continue;const e=GTA_ENCOUNTERS.find(x=>"ENCOUNTER: "+x.title===item.mission);if(e?.kind==="WEIRD")queue("B13");if(e?.id==="money9"&&/Bold.*bad/i.test(item.choice)&&s.gun>0&&s.car>0)queue("B11")}lastHistory=s.history.length}};
  const wrappedRender=render;render=()=>{wrappedRender();observe()};
  for(const dialog of [$("cityDialog"),$("gameMenu")])dialog.addEventListener("close",schedule);
  for(const id of ["cityOpen","menuOpen"])$(id).addEventListener("click",()=>{if(current)dismiss(false)});
