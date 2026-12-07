@@ -2,12 +2,12 @@
 "use strict";
 function installCinematics(){
  const scene=$("scene"),video=$("cinematicVideo"),controls=$("cinematicControls"),label=$("cinematicLabel"),skip=$("cinematicSkip");
- let clips=new Map(),active=null,timer=0,serial=0,owner=s,ready=false;
+ let clips=new Map(),active=null,timer=0,serial=0,owner=s,ready=false,gesture=false,scheduled=0;
  function validFile(p){return typeof p==="string"&&/^scenes\/clips\/[a-zA-Z0-9_-]+\.mp4$/.test(p)}
  function cleanup(){clearTimeout(timer);serial++;video.onended=null;video.onerror=null;video.onplaying=null;video.pause();video.removeAttribute("src");video.load();video.hidden=true;controls.hidden=true;scene.classList.remove("cinematic-playing");globalThis.GTXCinematicActive=false}
- function finish(){if(!active)return;const previous=active;active=null;cleanup();if(owner===s&&previous.pending===s.pending){previous.pending.cinematicSeen=true;save();render()}}
- function play(p,entry){
-  owner=s;active={pending:p,id:p.cinematic};globalThis.GTXCinematicActive=true;const mine=++serial;
+ function finish(){if(!active)return;const previous=active;active=null;cleanup();if(owner===s){if(previous.pending&&previous.pending===s.pending){previous.pending.cinematicSeen=true;save();render()}else if(previous.intro){if(!Array.isArray(s.cinematicIntros))s.cinematicIntros=[];if(!s.cinematicIntros.includes(previous.id))s.cinematicIntros.push(previous.id);save();render()}}}
+ function play(p,entry,intro=false){
+  owner=s;active={pending:intro?null:p,id:p.cinematic,intro};globalThis.GTXCinematicActive=true;const mine=++serial;
   video.muted=true;video.playsInline=true;video.loop=false;video.hidden=false;controls.hidden=false;scene.classList.add("cinematic-playing");label.textContent="CINEMATIC / "+p.cinematic;
   video.onended=()=>{if(mine===serial)finish()};video.onerror=()=>{if(mine===serial)finish()};
   video.onplaying=()=>{if(mine!==serial)return;clearTimeout(timer);timer=setTimeout(finish,Math.max(8000,Math.min(30000,(Number.isFinite(video.duration)?video.duration:entry.duration||10)*1000+3000)))};
@@ -23,7 +23,24 @@ function installCinematics(){
  skip.onclick=finish;
  document.addEventListener("keydown",e=>{if(active&&e.key==="Escape"){e.preventDefault();e.stopImmediatePropagation();finish()}},true);
  // prevent story or city interaction while a clip owns the panel; pending-result guard still protects state.
- const beforeRender=render;render=()=>{if(active&&(owner!==s||active.pending!==s.pending)){active=null;cleanup()}beforeRender()};
- async function load(){try{const response=await fetch("scenes/clips.json",{cache:"no-cache"});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.clips))return;for(const x of data.clips){if(/^M\d{2}-C[123]-[RSF]$/.test(x.id)&&validFile(x.file))clips.set(x.id,x)}ready=true}catch(e){}}
+ function checkIntro(){
+  if(!ready||!gesture||active||globalThis.GTXDialogueActive||s.pending||s.ended||!$("intro").hidden||$("gameMenu").open||$("cityDialog").open||s.loc!==missions[s.idx]?.[1])return;
+  const id="M"+String(s.idx+1).padStart(2,"0")+"-INTRO";
+  if(!clips.has(id)||(Array.isArray(s.cinematicIntros)&&s.cinematicIntros.includes(id)))return;
+  play({cinematic:id},clips.get(id),true);
+ }
+ function schedule(){clearTimeout(scheduled);scheduled=setTimeout(checkIntro,50)}
+ const beforeRender=render;render=()=>{if(active&&(owner!==s||(!active.intro&&active.pending!==s.pending)||(active.intro&&(s.pending||s.ended)))){active=null;cleanup()}beforeRender();schedule()};
+ const oldChoose=choose;choose=i=>{if(!active)oldChoose(i)};
+ const oldTravel=travel;travel=i=>{if(!active)oldTravel(i)};
+ $("cityOpen").addEventListener("click",()=>{if(active?.intro)finish()});
+ $("menuOpen").addEventListener("click",()=>{if(active?.intro)finish()});
+ const oldStart=$("start").onclick,oldSilent=$("silent").onclick;
+ $("start").onclick=()=>{gesture=true;oldStart?.();checkIntro()};
+ $("silent").onclick=()=>{gesture=true;oldSilent?.();checkIntro()};
+ document.addEventListener("click",()=>{if($("intro").hidden){gesture=true;schedule()}});
+ document.addEventListener("keydown",e=>{if(!e.repeat&&$("intro").hidden){gesture=true;schedule()}});
+
+ async function load(){try{const response=await fetch("scenes/clips.json",{cache:"no-cache"});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.clips))return;for(const x of data.clips){if(/^M\d{2}-(?:INTRO|C[123]-[RSF])$/.test(x.id)&&validFile(x.file))clips.set(x.id,x)}ready=true;schedule()}catch(e){}}
  load();
 }
