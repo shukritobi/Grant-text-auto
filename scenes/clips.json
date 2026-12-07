@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "clips": [],
+  "instructions": "Register a finished local MP4 only after uploading it. Example: {id:'M01-C1-R',file:'scenes/clips/m01-c1-r.mp4',duration:8}. Empty list preserves current gameplay."
+}
