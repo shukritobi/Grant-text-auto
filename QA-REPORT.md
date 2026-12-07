@@ -58,3 +58,6 @@ These counts reflect generated final states, not full campaign reachability.
 
 ## Limits
 The tests executed the shipped JavaScript with a lightweight mocked DOM and storage. Browser audio volume, visual rendering, actual browser interaction and public GitHub Pages deployment were not verified by these checks. All individual branch paths were covered as above, but all combinations of 20 missions, 200 encounters, stochastic results, free roam and investments cannot be exhaustively enumerated. The classifier state matrix is not proof that every ending has been reached in a full natural campaign.
+
+## Targeted rare-ending run
+An additional full campaign, starting from a normal new game with seed 510, encountered Number on a Napkin through travel, selected the betrayal route, then completed the 20 main missions and chose to leave. It reached **The Second Betrayal**. Combined with the 13 endings reached in the 1,500 mixed-policy full campaigns, all 14 ending families have now been reached in actual game logic. Total complete campaigns: 1,501; total main mission decisions: 30,020. Minor final polish: the initial investment enquiry no longer checks available cash before a stake is requested, and the betrayal aftermath clarifies that future trust is not predetermined.
