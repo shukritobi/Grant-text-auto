@@ -10,8 +10,8 @@ function installCinematics(){
   owner=s;active={pending:intro?null:p,id:p.cinematic,intro};globalThis.GTXCinematicActive=true;const mine=++serial;
   video.muted=true;video.playsInline=true;video.loop=false;video.hidden=false;controls.hidden=false;scene.classList.add("cinematic-playing");label.textContent="CINEMATIC / "+p.cinematic;
   video.onended=()=>{if(mine===serial)finish()};video.onerror=()=>{if(mine===serial)finish()};
-  video.onplaying=()=>{if(mine!==serial)return;clearTimeout(timer);timer=setTimeout(finish,Math.max(8000,Math.min(30000,(Number.isFinite(video.duration)?video.duration:entry.duration||10)*1000+3000)))};
-  timer=setTimeout(finish,5000);video.src=entry.file;
+  video.onplaying=()=>{if(mine!==serial)return;clearTimeout(timer);timer=setTimeout(finish,Math.max(8000,Math.min(120000,(Number.isFinite(video.duration)?video.duration:entry.duration||10)*1000+3000)))};
+  timer=setTimeout(finish,8000);video.src=entry.file;
   video.play().catch(()=>{if(mine===serial)finish()});
  }
  globalThis.GTXPlayResultClip=p=>{
@@ -41,6 +41,6 @@ function installCinematics(){
  document.addEventListener("click",()=>{if($("intro").hidden){gesture=true;schedule()}});
  document.addEventListener("keydown",e=>{if(!e.repeat&&$("intro").hidden){gesture=true;schedule()}});
 
- async function load(){try{const response=await fetch("scenes/clips.json",{cache:"no-cache"});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.clips))return;for(const x of data.clips){if(/^M\d{2}-(?:INTRO|C[123]-[RSF])$/.test(x.id)&&validFile(x.file))clips.set(x.id,x)}ready=true;schedule()}catch(e){}}
+ async function load(){try{const response=await fetch("scenes/clips.json",{cache:"no-cache"});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.clips))return;for(const x of data.clips){if(/^M\d{2}-(?:INTRO|C[123]-[RSF])$/.test(x.id)&&validFile(x.file))clips.set(x.id,x)}ready=true;if(s.pending?.cinematic)render();schedule()}catch(e){}}
  load();
 }
