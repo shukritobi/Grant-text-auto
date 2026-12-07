@@ -11,7 +11,7 @@ function installCinematics(){
   video.muted=true;video.playsInline=true;video.loop=false;video.hidden=false;controls.hidden=false;scene.classList.add("cinematic-playing");label.textContent="CINEMATIC / "+p.cinematic;
   video.onended=()=>{if(mine===serial)finish()};video.onerror=()=>{if(mine===serial)finish()};
   video.onplaying=()=>{if(mine!==serial)return;clearTimeout(timer);timer=setTimeout(finish,Math.max(8000,Math.min(120000,(Number.isFinite(video.duration)?video.duration:entry.duration||10)*1000+3000)))};
-  timer=setTimeout(finish,8000);video.src=entry.file;
+  timer=setTimeout(finish,8000);video.src=entry.file;scene.scrollIntoView?.({block:"nearest",behavior:"instant"});
   video.play().catch(()=>{if(mine===serial)finish()});
  }
  globalThis.GTXPlayResultClip=p=>{
@@ -33,7 +33,7 @@ function installCinematics(){
  const beforeRender=render;render=()=>{if(active&&(owner!==s||(!active.intro&&active.pending!==s.pending)||(active.intro&&(s.pending||s.ended)))){active=null;cleanup()}beforeRender();schedule()};
  const oldChoose=choose;choose=i=>{if(!active)oldChoose(i)};
  const oldTravel=travel;travel=i=>{if(!active)oldTravel(i)};
- $("cityOpen").addEventListener("click",()=>{if(active?.intro)finish()});
+ $("cityOpen").addEventListener("click",()=>{if(active)finish()});
  $("menuOpen").addEventListener("click",()=>{if(active?.intro)finish()});
  const oldStart=$("start").onclick,oldSilent=$("silent").onclick;
  $("start").onclick=()=>{gesture=true;oldStart?.();checkIntro()};
