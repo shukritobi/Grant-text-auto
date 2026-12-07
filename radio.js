@@ -1,7 +1,7 @@
 /* GTXTA FM - twenty original procedural instrumentals.
    No sampled recordings or borrowed melodies. */
 "use strict";
-const GTA_TRACKS=[{"id":0,"title":"After Hours","genre":"Psychedelic electro","bpm":116,"root":42,"mode":"minor","rhythm":"house","voice":"silk","progression":[0,8,3,10],"motif":[0,3,7,9,2,5,7,3],"bars":32},{"id":1,"title":"Second Sunrise","genre":"Soulful electro","bpm":104,"root":45,"mode":"major","rhythm":"funk","voice":"keys","progression":[0,9,5,7],"motif":[4,2,7,9,7,4,2,0],"bars":24},{"id":2,"title":"Pressure Circuit","genre":"Industrial electro","bpm":128,"root":40,"mode":"minor","rhythm":"industrial","voice":"drive","progression":[0,1,8,7],"motif":[0,1,7,3,6,5,1,0],"bars":32},{"id":3,"title":"Harbor Mirage","genre":"Sunset synth cruise","bpm":98,"root":43,"mode":"dorian","rhythm":"disco","voice":"glass","progression":[0,5,10,7],"motif":[7,9,5,3,2,0,9,7],"bars":24},{"id":4,"title":"Code Red","genre":"Emergency pulse","bpm":142,"root":38,"mode":"minor","rhythm":"break","voice":"pulse","progression":[0,10,1,7],"motif":[0,7,12,10,3,1,7,0],"bars":24},{"id":5,"title":"Electric Orchard","genre":"Psychedelic funk","bpm":108,"root":45,"mode":"dorian","rhythm":"funk","voice":"pluck","progression":[0,5,7,3],"motif":[3,7,9,7,2,5,3,0],"bars":32},{"id":6,"title":"Long Way Home","genre":"Road rock","bpm":118,"root":40,"mode":"major","rhythm":"rock","voice":"guitar","progression":[0,7,9,5],"motif":[7,4,2,0,4,7,11,9],"bars":32},{"id":7,"title":"Two in the City","genre":"Retro dance soul","bpm":112,"root":46,"mode":"major","rhythm":"disco","voice":"brass","progression":[0,5,9,7],"motif":[4,7,9,12,9,7,4,2],"bars":24},{"id":8,"title":"Fast Forward","genre":"Hyperpop arcade","bpm":148,"root":41,"mode":"minor","rhythm":"pop","voice":"chip","progression":[0,8,10,7],"motif":[12,10,7,3,5,7,15,12],"bars":24},{"id":9,"title":"Velvet Fever","genre":"Latin electro club","bpm":120,"root":43,"mode":"minor","rhythm":"latin","voice":"brass","progression":[0,5,8,7],"motif":[7,3,5,8,7,2,0,3],"bars":32},{"id":10,"title":"Easy on the Coast","genre":"Disco pop","bpm":114,"root":44,"mode":"major","rhythm":"disco","voice":"pluck","progression":[0,9,5,2],"motif":[0,4,9,7,2,4,7,11],"bars":32},{"id":11,"title":"Chrome Rhino","genre":"Heavy trap","bpm":74,"root":37,"mode":"minor","rhythm":"trap","voice":"sub","progression":[0,1,10,8],"motif":[0,0,3,1,7,6,3,0],"bars":24},{"id":12,"title":"Rain on Concrete","genre":"Atmospheric hip-hop","bpm":82,"root":39,"mode":"minor","rhythm":"trap","voice":"glass","progression":[0,8,5,10],"motif":[10,7,3,5,2,0,3,7],"bars":24},{"id":13,"title":"Arcade Menace","genre":"Rage trap / chip","bpm":156,"root":41,"mode":"minor","rhythm":"rage","voice":"drive","progression":[0,3,1,8],"motif":[12,7,3,10,6,1,0,7],"bars":32},{"id":14,"title":"Gold Coast Steps","genre":"Afro-electronic groove","bpm":105,"root":43,"mode":"major","rhythm":"afro","voice":"pluck","progression":[0,5,7,9],"motif":[4,2,0,7,9,7,4,2],"bars":32},{"id":15,"title":"Heart in Overdrive","genre":"Eurodance","bpm":136,"root":44,"mode":"minor","rhythm":"house","voice":"pulse","progression":[0,8,10,5],"motif":[7,10,12,15,14,10,7,5],"bars":32},{"id":16,"title":"Red Glass","genre":"Dark synth-pop","bpm":110,"root":39,"mode":"minor","rhythm":"pop","voice":"silk","progression":[0,5,8,3],"motif":[3,2,0,7,5,3,10,7],"bars":24},{"id":17,"title":"One More Night","genre":"Indie dance","bpm":122,"root":47,"mode":"dorian","rhythm":"break","voice":"guitar","progression":[0,3,5,10],"motif":[0,7,5,9,3,7,2,0],"bars":32},{"id":18,"title":"Letters at Dawn","genre":"Cinematic dream pop","bpm":86,"root":45,"mode":"major","rhythm":"slow","voice":"keys","progression":[0,4,5,9],"motif":[9,7,4,2,4,7,2,0],"bars":24},{"id":19,"title":"City of Headlights","genre":"Blues rock / boogie","bpm":124,"root":40,"mode":"dorian","rhythm":"rock","voice":"guitar","progression":[0,5,0,7],"motif":[0,3,5,7,10,7,5,3],"bars":32}];
+const GTA_TRACKS=[{"id":0,"title":"After Hours","genre":"Psychedelic electro","bpm":117.33333333333333,"root":42,"mode":"minor","rhythm":"house","voice":"silk","progression":[0,8,3,10],"motif":[0,3,7,9,2,5,7,3],"bars":88,"originalBpm":116},{"id":1,"title":"Second Sunrise","genre":"Soulful electro","bpm":106.66666666666667,"root":45,"mode":"major","rhythm":"funk","voice":"keys","progression":[0,9,5,7],"motif":[4,2,7,9,7,4,2,0],"bars":80,"originalBpm":104},{"id":2,"title":"Pressure Circuit","genre":"Industrial electro","bpm":128,"root":40,"mode":"minor","rhythm":"industrial","voice":"drive","progression":[0,1,8,7],"motif":[0,1,7,3,6,5,1,0],"bars":96,"originalBpm":128},{"id":3,"title":"Harbor Mirage","genre":"Sunset synth cruise","bpm":96,"root":43,"mode":"dorian","rhythm":"disco","voice":"glass","progression":[0,5,10,7],"motif":[7,9,5,3,2,0,9,7],"bars":72,"originalBpm":98},{"id":4,"title":"Code Red","genre":"Emergency pulse","bpm":144,"root":38,"mode":"minor","rhythm":"break","voice":"pulse","progression":[0,10,1,7],"motif":[0,7,12,10,3,1,7,0],"bars":108,"originalBpm":142},{"id":5,"title":"Electric Orchard","genre":"Psychedelic funk","bpm":106.66666666666667,"root":45,"mode":"dorian","rhythm":"funk","voice":"pluck","progression":[0,5,7,3],"motif":[3,7,9,7,2,5,3,0],"bars":80,"originalBpm":108},{"id":6,"title":"Long Way Home","genre":"Road rock","bpm":117.33333333333333,"root":40,"mode":"major","rhythm":"rock","voice":"guitar","progression":[0,7,9,5],"motif":[7,4,2,0,4,7,11,9],"bars":88,"originalBpm":118},{"id":7,"title":"Two in the City","genre":"Retro dance soul","bpm":112,"root":46,"mode":"major","rhythm":"disco","voice":"brass","progression":[0,5,9,7],"motif":[4,7,9,12,9,7,4,2],"bars":84,"originalBpm":112},{"id":8,"title":"Fast Forward","genre":"Hyperpop arcade","bpm":149.33333333333334,"root":41,"mode":"minor","rhythm":"pop","voice":"chip","progression":[0,8,10,7],"motif":[12,10,7,3,5,7,15,12],"bars":112,"originalBpm":148},{"id":9,"title":"Velvet Fever","genre":"Latin electro club","bpm":122.66666666666667,"root":43,"mode":"minor","rhythm":"latin","voice":"brass","progression":[0,5,8,7],"motif":[7,3,5,8,7,2,0,3],"bars":92,"originalBpm":120},{"id":10,"title":"Easy on the Coast","genre":"Disco pop","bpm":112,"root":44,"mode":"major","rhythm":"disco","voice":"pluck","progression":[0,9,5,2],"motif":[0,4,9,7,2,4,7,11],"bars":84,"originalBpm":114},{"id":11,"title":"Chrome Rhino","genre":"Heavy trap","bpm":74.66666666666667,"root":37,"mode":"minor","rhythm":"trap","voice":"sub","progression":[0,1,10,8],"motif":[0,0,3,1,7,6,3,0],"bars":56,"originalBpm":74},{"id":12,"title":"Rain on Concrete","genre":"Atmospheric hip-hop","bpm":80,"root":39,"mode":"minor","rhythm":"trap","voice":"glass","progression":[0,8,5,10],"motif":[10,7,3,5,2,0,3,7],"bars":60,"originalBpm":82},{"id":13,"title":"Arcade Menace","genre":"Rage trap / chip","bpm":154.66666666666666,"root":41,"mode":"minor","rhythm":"rage","voice":"drive","progression":[0,3,1,8],"motif":[12,7,3,10,6,1,0,7],"bars":116,"originalBpm":156},{"id":14,"title":"Gold Coast Steps","genre":"Afro-electronic groove","bpm":106.66666666666667,"root":43,"mode":"major","rhythm":"afro","voice":"pluck","progression":[0,5,7,9],"motif":[4,2,0,7,9,7,4,2],"bars":80,"originalBpm":105},{"id":15,"title":"Heart in Overdrive","genre":"Eurodance","bpm":138.66666666666666,"root":44,"mode":"minor","rhythm":"house","voice":"pulse","progression":[0,8,10,5],"motif":[7,10,12,15,14,10,7,5],"bars":104,"originalBpm":136},{"id":16,"title":"Red Glass","genre":"Dark synth-pop","bpm":112,"root":39,"mode":"minor","rhythm":"pop","voice":"silk","progression":[0,5,8,3],"motif":[3,2,0,7,5,3,10,7],"bars":84,"originalBpm":110},{"id":17,"title":"One More Night","genre":"Indie dance","bpm":122.66666666666667,"root":47,"mode":"dorian","rhythm":"break","voice":"guitar","progression":[0,3,5,10],"motif":[0,7,5,9,3,7,2,0],"bars":92,"originalBpm":122},{"id":18,"title":"Letters at Dawn","genre":"Cinematic dream pop","bpm":85.33333333333333,"root":45,"mode":"major","rhythm":"slow","voice":"keys","progression":[0,4,5,9],"motif":[9,7,4,2,4,7,2,0],"bars":64,"originalBpm":86},{"id":19,"title":"City of Headlights","genre":"Blues rock / boogie","bpm":122.66666666666667,"root":40,"mode":"dorian","rhythm":"rock","voice":"guitar","progression":[0,5,0,7],"motif":[0,3,5,7,10,7,5,3],"bars":92,"originalBpm":124}];
 const GTA_RADIO=(()=>{
  const TAU=Math.PI*2, RATE=24000;
  const freq=n=>440*2**((n-69)/12);
@@ -58,12 +58,12 @@ const GTA_RADIO=(()=>{
   function perc(t,amp){add(t,.12,.38,amp,x=>(Math.sin(TAU*(390*x+1.2*(1-Math.exp(-x*35))))*.8+rand()*.15)*Math.exp(-x*34))}
   const motif=tr.motif, key=tr.root+24;
   for(let b=0;b<tr.bars;b++){
-   const start=b*barD,section=Math.floor(b/(tr.bars/4)),breakdown=section===2,busy=section===1||section===3;
-   const interval=tr.progression[Math.floor(b/2)%4],root=tr.root+interval-(interval>7?12:0);
+   const start=b*barD,section=Math.min(7,Math.floor(b*8/tr.bars)),breakdown=section===3||section===6,busy=[2,4,5,7].includes(section);
+   const interval=tr.progression[(Math.floor(b/2)+(section===4?1:0))%4],root=tr.root+interval-(interval>7?12:0);
    const chordMinor=tr.mode==="major"?[2,4,9].includes(interval):[0,5,7].includes(interval)&&!(tr.mode==="dorian"&&interval===5);
    const chord=[root+12,root+12+(chordMinor?3:4),root+19,root+22+(chordMinor?0:1),root+26];
    chord.forEach((n,i)=>pad(start,n,barD+.19,(i-2)*.35,slow?.054:heavy?.022:.034));
-   const bs=breakdown?pattern.b.filter((_,i)=>i%2===0):pattern.b;
+   const bs=breakdown||section===0&&b<4?pattern.b.filter((_,i)=>i%2===0):pattern.b;
    bs.forEach((st,i)=>{const note=root+(i%5===2?12:i%5===4?7:0);bass(start+st*step,note,step*(heavy?2.2:1.5),heavy?.29:slow?.17:.22)});
    pattern.k.forEach((st,i)=>{if(!breakdown||i%2===0||b%8>=6)kick(start+st*step,heavy?.37:slow?.20:.30)});
    pattern.s.forEach(st=>snare(start+st*step,heavy?.23:slow?.12:.19));
@@ -71,11 +71,11 @@ const GTA_RADIO=(()=>{
    if(["latin","afro"].includes(tr.rhythm))for(const st of [1,5,9,13,15])perc(start+st*step,.11);
    const arps=breakdown?[1,7,12]:busy?[1,3,5,7,9,11,13,15]:[1,5,9,13];
    arps.forEach((st,i)=>{const n=chord[(i+b)%chord.length]+(i%3===0?12:0);synth(start+st*step,n,step*1.7,i%2?.6:-.6,slow?.095:.065,["drive","sub"].includes(tr.voice)?"glass":"pluck")});
-   if(section>0||b>=2){
+   if(section>0||b>=4){
     const timings=slow?[0,5,10]:heavy?[0,2,5,8,11,14]:[1,4,7,10,14];
-    timings.forEach((st,i)=>{const mi=(i+b%2*3+section*2)%motif.length;const n=key+motif[mi]+(busy&&b%8===7&&i===0?12:0);const d=step*(slow?4.0:i%2?1.5:2.6);synth(start+st*step,n,d,i%2?.27:-.28,heavy?.105:.13,tr.voice);if(!heavy)synth(start+(st+3)*step,n,d,i%2?-.65:.65,.029,tr.voice)});
+    timings.forEach((st,i)=>{const mi=(i+b%2*3+section*2)%motif.length;const shift=section===5?12:section===6?-12:0;const n=key+motif[mi]+shift+(busy&&b%8===7&&i===0?12:0);const d=step*(slow?4.0:i%2?1.5:2.6);synth(start+st*step,n,d,i%2?.27:-.28,heavy?.105:.13,tr.voice);if(!heavy)synth(start+(st+3)*step,n,d,i%2?-.65:.65,.029,tr.voice)});
    }
-   if(b%8===7&&!slow)for(let j=0;j<4;j++)snare(start+(12+j)*step,.055+j*.016);
+   if(section===5||section===7){const upper=chord[2]+12;[3,11].forEach((st,i)=>synth(start+st*step,upper+(i?7:0),step*2,i?.7:-.7,.045,tr.voice))}if(b%8===7&&!slow)for(let j=0;j<4;j++)snare(start+(12+j)*step,.055+j*.016);
   }
   let peak=0;for(let i=0;i<len;i++)peak=Math.max(peak,Math.abs(left[i]),Math.abs(right[i]));
   const gain=.92/Math.max(.2,peak);for(let i=0;i<len;i++){left[i]=soft(left[i]*gain)*1.16;right[i]=soft(right[i]*gain)*1.16}
@@ -89,29 +89,51 @@ function installRadio(){
  const KEY="gta-radio-settings-v1";let prefs={on:true,volume:48,track:0,repeat:"all",shuffle:false};
  try{const p=JSON.parse(localStorage.getItem(KEY)||"null");if(p){prefs.on=p.on!==false;prefs.volume=Number.isFinite(p.volume)?Math.max(0,Math.min(100,p.volume)):48;prefs.track=Number.isInteger(p.track)&&p.track>=0&&p.track<GTA_TRACKS.length?p.track:0;prefs.repeat=p.repeat==="one"?"one":"all";prefs.shuffle=!!p.shuffle}}catch(e){}
  let source=null,bus=null,duck=null,offset=0,started=0,active=false,failed=false,building=false,duckUntil=0;
- const cache=new Map();
+ const cache=new Map(),jobs=new Map();let worker=null,seq=0,token=0;
  const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(prefs))}catch(e){}};
  const controls=el("div","radio-controls"),toggle=el("button","small radio-toggle",""),prev=el("button","small","◀"),next=el("button","small","▶"),repeat=el("button","small",""),shuffle=el("button","small",""),slider=el("input","radio-volume"),label=el("span","radio-label",""),select=el("select","radio-select");
  for(const [b,a] of [[prev,"Previous track"],[next,"Next track"],[repeat,"Repeat mode"],[shuffle,"Shuffle playlist"],[toggle,"Toggle music"]]){b.type="button";b.setAttribute("aria-label",a)}
  slider.type="range";slider.min=0;slider.max=100;slider.step=1;slider.setAttribute("aria-label","Music volume");select.setAttribute("aria-label","Choose radio track");
  for(const t of GTA_TRACKS){const o=el("option","",String(t.id+1).padStart(2,"0")+" / "+t.title);o.value=t.id;select.append(o)}
  controls.append(toggle,prev,next,repeat,shuffle,slider,select,label);$("sound").parentNode.append(controls);
- function refresh(){const tr=GTA_TRACKS[prefs.track];toggle.textContent=failed?"RETRY":building?"TUNING...":!prefs.on?"MUSIC OFF":active?"MUSIC ON":"MUSIC ▶";toggle.setAttribute("aria-pressed",String(prefs.on));repeat.textContent=prefs.repeat==="one"?"REPEAT 1":"REPEAT ALL";shuffle.textContent=prefs.shuffle?"SHUFFLE ON":"SHUFFLE";shuffle.setAttribute("aria-pressed",String(prefs.shuffle));slider.value=prefs.volume;select.value=String(prefs.track);label.textContent=failed?"TAP TO RETRY":tr.genre.toUpperCase()+" / "+tr.bpm+" BPM";}
+ function refresh(){const tr=GTA_TRACKS[prefs.track];toggle.textContent=failed?"RETRY":building?"TUNING...":!prefs.on?"MUSIC OFF":active?"MUSIC ON":"MUSIC ▶";toggle.setAttribute("aria-pressed",String(prefs.on));repeat.textContent=prefs.repeat==="one"?"REPEAT 1":"REPEAT ALL";shuffle.textContent=prefs.shuffle?"SHUFFLE ON":"SHUFFLE";shuffle.setAttribute("aria-pressed",String(prefs.shuffle));slider.value=prefs.volume;select.value=String(prefs.track);label.textContent=failed?"TAP TO RETRY":tr.genre.toUpperCase()+" / "+Math.round(tr.bpm)+" BPM / 3:00";}
  function gain(){if(bus&&ctx)bus.gain.setTargetAtTime(Math.pow(prefs.volume/100,1.3)*.8,ctx.currentTime,.05)}
- function stop(keep=true){if(source&&ctx){const old=source;if(keep)offset=(offset+Math.max(0,ctx.currentTime-started))%(old.buffer?.duration||1);source=null;old.onended=null;try{old.stop()}catch(e){}try{old.disconnect()}catch(e){}}active=false;if(!keep)offset=0;refresh()}
- function getBuffer(index){if(cache.has(index)){const v=cache.get(index);cache.delete(index);cache.set(index,v);return v}const song=GTA_RADIO.render(index),b=ctx.createBuffer(2,song.length,song.rate);b.getChannelData(0).set(song.left);b.getChannelData(1).set(song.right);cache.set(index,b);while(cache.size>2)cache.delete(cache.keys().next().value);return b}
- function nextIndex(direction=1){if(prefs.shuffle&&direction===1){const choices=GTA_TRACKS.length-1;return (prefs.track+1+Math.floor(Math.random()*choices))%GTA_TRACKS.length}return (prefs.track+direction+GTA_TRACKS.length)%GTA_TRACKS.length}
- function play(){if(!prefs.on||building)return;if(source){if(ctx?.state==="suspended")ctx.resume().catch(()=>{});return}
-  failed=false;building=true;refresh();
-  try{audio();if(!ctx)throw Error("No audio");
-   if(!bus){bus=ctx.createGain();duck=ctx.createGain();duck.gain.value=1;bus.gain.value=0;bus.connect(duck);duck.connect(ctx.destination)}
-   const b=getBuffer(prefs.track);gain();const node=ctx.createBufferSource();node.buffer=b;node.loop=prefs.repeat==="one";node.loopStart=0;node.loopEnd=b.duration;node.connect(bus);source=node;started=ctx.currentTime;offset%=b.duration;
-   node.onended=()=>{if(source!==node)return;source=null;active=false;offset=0;if(!prefs.on)return;prefs.track=nextIndex();persist();play()};
-   node.start(0,offset);active=true;if(ctx.state==="suspended")ctx.resume().catch(()=>{failed=true;stop()});
-  }catch(e){failed=true;stop()}finally{building=false;refresh()}
+ function stop(keep=true){token++;building=false;if(source&&ctx){const old=source;if(keep)offset=(offset+Math.max(0,ctx.currentTime-started))%(old.buffer?.duration||1);source=null;old.onended=null;try{old.stop()}catch(e){}try{old.disconnect()}catch(e){}}active=false;if(!keep)offset=0;refresh()}
+ function generate(index){
+  if(jobs.has(index))return jobs.get(index);
+  let task;
+  if(typeof Worker!=="undefined"){
+   try{
+    if(!worker){worker=new Worker("radio-worker.js?v=30")}
+    task=new Promise((resolve,reject)=>{
+     const id=++seq;
+     const done=e=>{if(e.data.id!==id)return;worker.removeEventListener("message",done);worker.removeEventListener("error",err);if(e.data.error)reject(Error(e.data.error));else resolve(e.data)};
+     const err=e=>{worker?.removeEventListener("message",done);worker?.removeEventListener("error",err);reject(Error(e.message||"Radio worker failed"))};
+     worker.addEventListener("message",done);worker.addEventListener("error",err);worker.postMessage({id,index});
+    });
+   }catch(e){task=null}
+  }
+  if(!task)task=Promise.resolve().then(()=>GTA_RADIO.render(index));
+  const tracked=task.finally(()=>jobs.delete(index));jobs.set(index,tracked);return tracked;
  }
- function tune(index){if(index<0||index>=GTA_TRACKS.length)return;stop(false);prefs.track=index;persist();if(prefs.on)play();refresh()}
- toggle.onclick=()=>{if(failed){prefs.on=true;failed=false;play()}else if(active||!prefs.on){prefs.on=!prefs.on;if(prefs.on)play();else stop()}else play();persist();refresh()};
+ async function getBuffer(index){if(cache.has(index)){const v=cache.get(index);cache.delete(index);cache.set(index,v);return v}
+  const song=await generate(index);if(cache.has(index))return cache.get(index);
+  const b=ctx.createBuffer(2,song.length,song.rate);b.getChannelData(0).set(song.left);b.getChannelData(1).set(song.right);cache.set(index,b);while(cache.size>2)cache.delete(cache.keys().next().value);return b;
+ }
+ function nextIndex(direction=1){if(prefs.shuffle&&direction===1){const choices=GTA_TRACKS.length-1;return (prefs.track+1+Math.floor(Math.random()*choices))%GTA_TRACKS.length}return (prefs.track+direction+GTA_TRACKS.length)%GTA_TRACKS.length}
+ async function play(){if(!prefs.on||building)return;if(source){if(ctx?.state==="suspended")ctx.resume().catch(()=>{});return}
+  const mine=++token,index=prefs.track;failed=false;building=true;refresh();
+  try{audio();if(!ctx)throw Error("No audio");if(ctx.state==="suspended")ctx.resume().catch(()=>{});
+   if(!bus){bus=ctx.createGain();duck=ctx.createGain();duck.gain.value=1;bus.gain.value=0;bus.connect(duck);duck.connect(ctx.destination)}
+   const b=await getBuffer(index);if(mine!==token||!prefs.on||index!==prefs.track)return;
+   gain();const node=ctx.createBufferSource();node.buffer=b;node.loop=prefs.repeat==="one";node.loopStart=0;node.loopEnd=b.duration;node.connect(bus);source=node;started=ctx.currentTime;offset%=b.duration;
+   node.onended=()=>{if(source!==node)return;source=null;active=false;offset=0;if(!prefs.on)return;prefs.track=nextIndex();persist();play()};
+   node.start(0,offset);active=true;if(ctx.state==="suspended")ctx.resume().catch(()=>{if(mine===token){failed=true;stop()}});
+   if(prefs.repeat==="all"&&!prefs.shuffle&&typeof Worker!=="undefined")getBuffer((index+1)%GTA_TRACKS.length).catch(()=>{});
+  }catch(e){if(mine===token){failed=true;stop()}}finally{if(mine===token){building=false;refresh()}}
+ }
+ function tune(index){if(!Number.isInteger(index)||index<0||index>=GTA_TRACKS.length)return;stop(false);prefs.track=index;persist();if(prefs.on)play();refresh()}
+ toggle.onclick=()=>{if(failed){prefs.on=true;failed=false;play()}else if(active||building||!prefs.on){prefs.on=!prefs.on;if(prefs.on)play();else stop()}else play();persist();refresh()};
  prev.onclick=()=>tune(nextIndex(-1));next.onclick=()=>tune(nextIndex(1));select.onchange=()=>tune(Number(select.value));
  repeat.onclick=()=>{prefs.repeat=prefs.repeat==="one"?"all":"one";if(source)source.loop=prefs.repeat==="one";persist();refresh()};
  shuffle.onclick=()=>{prefs.shuffle=!prefs.shuffle;persist();refresh()};
