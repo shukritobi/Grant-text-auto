@@ -113,6 +113,6 @@ function installExpansion(){
  else if(tab==="CREW"){head(p,"// SPECIALIST SKILLS");for(const [k,v] of Object.entries(s.skills))meter(p,k.toUpperCase(),v,20)}
  showModal();save()};
  const oldReset=reset;reset=()=>{if(s.pending)return;oldReset();init(s);render()};$("reset").onclick=reset;
- document.addEventListener("keydown",e=>{if(!s.pending)return;if(["1","2","3"].includes(e.key)){e.preventDefault();e.stopImmediatePropagation();if(s.pending.mode==="enc")resolveEncounter(Number(e.key)-1)}else if(e.key==="Enter"&&s.pending.mode==="result"&&!["BUTTON","INPUT"].includes(document.activeElement?.tagName)){e.preventDefault();e.stopImmediatePropagation();box.querySelector("button")?.click()}},true);
+ document.addEventListener("keydown",e=>{if($("gameMenu")?.open||!s.pending)return;if(["1","2","3"].includes(e.key)){e.preventDefault();e.stopImmediatePropagation();if(s.pending.mode==="enc")resolveEncounter(Number(e.key)-1)}else if(e.key==="Enter"&&s.pending.mode==="result"&&!["BUTTON","INPUT"].includes(document.activeElement?.tagName)){e.preventDefault();e.stopImmediatePropagation();box.querySelector("button")?.click()}},true);
  const intro=$("intro");intro.querySelector(".modalbox p:nth-of-type(2)").textContent="20 story missions. 8 major scores. 14 ending families. "+GTA_ENCOUNTERS.length+" unique encounters, business investments and hidden consequences.";
 }
