@@ -44,17 +44,17 @@
     {
       "id": "M03-INTRO",
       "file": "scenes/clips/m03-intro.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M03-C1-S",
       "file": "scenes/clips/m03-c1-s.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M03-C1-F",
       "file": "scenes/clips/m03-c1-f.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M03-C2-S",
@@ -64,12 +64,12 @@
     {
       "id": "M03-C2-F",
       "file": "scenes/clips/m03-c2-f.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M03-C3-S",
       "file": "scenes/clips/m03-c3-s.mp4",
-      "duration": 10.0
+      "duration": 10
     },
     {
       "id": "M04-INTRO",
@@ -99,6 +99,71 @@
     {
       "id": "M07-INTRO",
       "file": "scenes/clips/m07-intro.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M03-C3-F",
+      "file": "scenes/clips/m03-c3-f.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M04-C1-R",
+      "file": "scenes/clips/m04-c1-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M04-C2-R",
+      "file": "scenes/clips/m04-c2-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M04-C3-R",
+      "file": "scenes/clips/m04-c3-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-C1-F",
+      "file": "scenes/clips/m05-c1-f.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-C1-S",
+      "file": "scenes/clips/m05-c1-s.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-C2-S",
+      "file": "scenes/clips/m05-c2-s.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-C3-F",
+      "file": "scenes/clips/m05-c3-f.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M05-C3-S",
+      "file": "scenes/clips/m05-c3-s.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M06-C1-R",
+      "file": "scenes/clips/m06-c1-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M06-C2-R",
+      "file": "scenes/clips/m06-c2-r.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M07-C1-F",
+      "file": "scenes/clips/m07-c1-f.mp4",
+      "duration": 10
+    },
+    {
+      "id": "M07-C1-S",
+      "file": "scenes/clips/m07-c1-s.mp4",
       "duration": 10
     }
   ],
