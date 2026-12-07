@@ -5,7 +5,22 @@
       "id": "M01-INTRO",
       "file": "scenes/clips/m01-intro.mp4",
       "duration": 60
+    },
+    {
+      "id": "M01-C1-R",
+      "file": "scenes/clips/m01-c1-r.mp4",
+      "duration": 9.9
+    },
+    {
+      "id": "M01-C2-R",
+      "file": "scenes/clips/m01-c2-r.mp4",
+      "duration": 9.9
+    },
+    {
+      "id": "M01-C3-R",
+      "file": "scenes/clips/m01-c3-r.mp4",
+      "duration": 9.9
     }
   ],
-  "instructions": "Opening intro registered. Add decision-result clips later using IDs like M01-C1-R, M01-C2-R, M01-C3-R."
+  "instructions": "Opening intro and Mission 1 decision clips registered. Add additional clips using stable outcome IDs."
 }
