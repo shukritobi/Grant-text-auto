@@ -1,0 +1,1 @@
+"use strict";importScripts("radio.js?v=30");self.onmessage=e=>{const {id,index}=e.data;try{const a=GTA_RADIO.render(index);self.postMessage({id,...a},[a.left.buffer,a.right.buffer])}catch(err){self.postMessage({id,error:String(err)})}};
