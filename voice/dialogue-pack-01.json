@@ -1,0 +1,857 @@
+{
+  "version": 1,
+  "status": "generated source stems; individual clips and runtime integration pending",
+  "flowId": "RuT5dujyuDuwRK0aFGRK",
+  "model": "eleven_v4",
+  "voices": {
+    "John": "Ash - Calm, Soothing, Magnetic Narrative Male Voice",
+    "Eve": "Cali - Confident tone"
+  },
+  "scenes": [
+    {
+      "id": "C01",
+      "title": "Six Hundred and Fifty Bucks",
+      "trigger": {
+        "beforeMission": 1,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Six hundred and fifty bucks. That's everything we've got.",
+          "sourceGenerationId": "kILkLuqiCsTVCMNiNYOT",
+          "sourceLine": 1,
+          "audioFile": "voice/c01-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Don't forget the car.",
+          "sourceGenerationId": "VhP9A6rs2Pf0iFv2y1LL",
+          "sourceLine": 1,
+          "audioFile": "voice/c01-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "This piece of shit?",
+          "sourceGenerationId": "kILkLuqiCsTVCMNiNYOT",
+          "sourceLine": 2,
+          "audioFile": "voice/c01-john-02.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Hey. This piece of shit is the only thing that hasn't betrayed us.",
+          "sourceGenerationId": "VhP9A6rs2Pf0iFv2y1LL",
+          "sourceLine": 2,
+          "audioFile": "voice/c01-eve-02.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Give it a week.",
+          "sourceGenerationId": "kILkLuqiCsTVCMNiNYOT",
+          "sourceLine": 3,
+          "audioFile": "voice/c01-john-03.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Promise me something, John.",
+          "sourceGenerationId": "VhP9A6rs2Pf0iFv2y1LL",
+          "sourceLine": 3,
+          "audioFile": "voice/c01-eve-03.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "What?",
+          "sourceGenerationId": "kILkLuqiCsTVCMNiNYOT",
+          "sourceLine": 4,
+          "audioFile": "voice/c01-john-04.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "When we finally make enough money, we stop.",
+          "sourceGenerationId": "VhP9A6rs2Pf0iFv2y1LL",
+          "sourceLine": 4,
+          "audioFile": "voice/c01-eve-04.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Yeah. We stop.",
+          "sourceGenerationId": "kILkLuqiCsTVCMNiNYOT",
+          "sourceLine": 5,
+          "audioFile": "voice/c01-john-05.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You didn't even look at me when you said that.",
+          "sourceGenerationId": "VhP9A6rs2Pf0iFv2y1LL",
+          "sourceLine": 5,
+          "audioFile": "voice/c01-eve-05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "Two Seats, One Road",
+      "trigger": {
+        "beforeMission": 8,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "What would you do if we had a million dollars tomorrow?",
+          "sourceGenerationId": "Wr6RjCE2egkBzHhY42J9",
+          "sourceLine": 1,
+          "audioFile": "voice/c02-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Buy a house. Somewhere quiet.",
+          "sourceGenerationId": "qKvgQxAuSkW3mZwVBSWY",
+          "sourceLine": 1,
+          "audioFile": "voice/c02-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Bullshit.",
+          "sourceGenerationId": "Wr6RjCE2egkBzHhY42J9",
+          "sourceLine": 2,
+          "audioFile": "voice/c02-eve-02.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "What?",
+          "sourceGenerationId": "qKvgQxAuSkW3mZwVBSWY",
+          "sourceLine": 2,
+          "audioFile": "voice/c02-john-02.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You'd spend half of it trying to make another million.",
+          "sourceGenerationId": "Wr6RjCE2egkBzHhY42J9",
+          "sourceLine": 3,
+          "audioFile": "voice/c02-eve-03.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "What's wrong with wanting more?",
+          "sourceGenerationId": "qKvgQxAuSkW3mZwVBSWY",
+          "sourceLine": 3,
+          "audioFile": "voice/c02-john-03.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Nothing. Until everything you've already got stops being enough.",
+          "sourceGenerationId": "Wr6RjCE2egkBzHhY42J9",
+          "sourceLine": 4,
+          "audioFile": "voice/c02-eve-04.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "You talking about money?",
+          "sourceGenerationId": "qKvgQxAuSkW3mZwVBSWY",
+          "sourceLine": 4,
+          "audioFile": "voice/c02-john-04.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "I'm talking about us, you idiot.",
+          "sourceGenerationId": "Wr6RjCE2egkBzHhY42J9",
+          "sourceLine": 5,
+          "audioFile": "voice/c02-eve-05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "The Things We Owe",
+      "trigger": {
+        "beforeMission": 12,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You know what's funny? Guys like us steal ten grand, we're criminals. These assholes steal ten million, they're businessmen.",
+          "sourceGenerationId": "jLFBY0K94LhEINDwQzs4",
+          "sourceLine": 1,
+          "audioFile": "voice/c03-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You jealous?",
+          "sourceGenerationId": "ajPqmmoKXbggkXqFTNJ7",
+          "sourceLine": 1,
+          "audioFile": "voice/c03-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Maybe.",
+          "sourceGenerationId": "jLFBY0K94LhEINDwQzs4",
+          "sourceLine": 2,
+          "audioFile": "voice/c03-john-02.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "That's the problem with you.",
+          "sourceGenerationId": "ajPqmmoKXbggkXqFTNJ7",
+          "sourceLine": 2,
+          "audioFile": "voice/c03-eve-02.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "What is?",
+          "sourceGenerationId": "jLFBY0K94LhEINDwQzs4",
+          "sourceLine": 3,
+          "audioFile": "voice/c03-john-03.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You don't hate them because they're crooked. You hate them because they're better at it.",
+          "sourceGenerationId": "ajPqmmoKXbggkXqFTNJ7",
+          "sourceLine": 3,
+          "audioFile": "voice/c03-eve-03.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "That's a little harsh.",
+          "sourceGenerationId": "jLFBY0K94LhEINDwQzs4",
+          "sourceLine": 4,
+          "audioFile": "voice/c03-john-04.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Tell me I'm wrong.",
+          "sourceGenerationId": "ajPqmmoKXbggkXqFTNJ7",
+          "sourceLine": 4,
+          "audioFile": "voice/c03-eve-04.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "How Much Is Enough?",
+      "trigger": {
+        "beforeMission": 14,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "I could fix this place up.",
+          "sourceGenerationId": "KriwXziBp5mf4adBaHfc",
+          "sourceLine": 1,
+          "audioFile": "voice/c04-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Roof's fucked. Plumbing's fucked. Probably got rats.",
+          "sourceGenerationId": "iCQQm0UiSPFfohg0PS8M",
+          "sourceLine": 1,
+          "audioFile": "voice/c04-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Sounds like our first apartment.",
+          "sourceGenerationId": "KriwXziBp5mf4adBaHfc",
+          "sourceLine": 2,
+          "audioFile": "voice/c04-eve-02.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "We nearly died in that apartment.",
+          "sourceGenerationId": "iCQQm0UiSPFfohg0PS8M",
+          "sourceLine": 2,
+          "audioFile": "voice/c04-john-02.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Yeah. But we laughed a lot.",
+          "sourceGenerationId": "KriwXziBp5mf4adBaHfc",
+          "sourceLine": 3,
+          "audioFile": "voice/c04-eve-03.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "We were broke.",
+          "sourceGenerationId": "iCQQm0UiSPFfohg0PS8M",
+          "sourceLine": 3,
+          "audioFile": "voice/c04-john-03.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "And somehow you were happier.",
+          "sourceGenerationId": "KriwXziBp5mf4adBaHfc",
+          "sourceLine": 4,
+          "audioFile": "voice/c04-eve-04.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "I just don't wanna go back to having nothing.",
+          "sourceGenerationId": "iCQQm0UiSPFfohg0PS8M",
+          "sourceLine": 4,
+          "audioFile": "voice/c04-john-04.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Then stop gambling everything we have.",
+          "sourceGenerationId": "KriwXziBp5mf4adBaHfc",
+          "sourceLine": 5,
+          "audioFile": "voice/c04-eve-05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "Before Sunrise",
+      "trigger": {
+        "beforeMission": 17,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You scared?",
+          "sourceGenerationId": "O3Pv3MPFNVuAPfpySVyg",
+          "sourceLine": 1,
+          "audioFile": "voice/c05-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Fucking terrified.",
+          "sourceGenerationId": "RMs4dclTHO3D8YihcCRv",
+          "sourceLine": 1,
+          "audioFile": "voice/c05-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Me too.",
+          "sourceGenerationId": "O3Pv3MPFNVuAPfpySVyg",
+          "sourceLine": 2,
+          "audioFile": "voice/c05-john-02.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "First honest thing you've said all night.",
+          "sourceGenerationId": "RMs4dclTHO3D8YihcCRv",
+          "sourceLine": 2,
+          "audioFile": "voice/c05-eve-02.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "If this goes bad...",
+          "sourceGenerationId": "O3Pv3MPFNVuAPfpySVyg",
+          "sourceLine": 3,
+          "audioFile": "voice/c05-john-03.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Don't.",
+          "sourceGenerationId": "RMs4dclTHO3D8YihcCRv",
+          "sourceLine": 3,
+          "audioFile": "voice/c05-eve-03.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "I just wanna say...",
+          "sourceGenerationId": "O3Pv3MPFNVuAPfpySVyg",
+          "sourceLine": 4,
+          "audioFile": "voice/c05-john-04.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Say it tomorrow. Give yourself a reason to be there.",
+          "sourceGenerationId": "RMs4dclTHO3D8YihcCRv",
+          "sourceLine": 4,
+          "audioFile": "voice/c05-eve-04.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Tomorrow, then.",
+          "sourceGenerationId": "O3Pv3MPFNVuAPfpySVyg",
+          "sourceLine": 5,
+          "audioFile": "voice/c05-john-05.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "title": "Bigfoot",
+      "trigger": {
+        "condition": "after Bigfoot discovery flag",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "I'm telling you, that thing was eight feet tall.",
+          "sourceGenerationId": "LQN6n0qj1SFJCTzjTDIN",
+          "sourceLine": 1,
+          "audioFile": "voice/b01-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You said the same thing about the landlord.",
+          "sourceGenerationId": "VWrbNEgRGyfWnxUave7h",
+          "sourceLine": 1,
+          "audioFile": "voice/b01-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "title": "Premium Air",
+      "trigger": {
+        "condition": "after actual bottled-air investment loss only",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "It was premium air.",
+          "sourceGenerationId": "LQN6n0qj1SFJCTzjTDIN",
+          "sourceLine": 2,
+          "audioFile": "voice/b02-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Roll down the fucking window, Warren Buffett.",
+          "sourceGenerationId": "VWrbNEgRGyfWnxUave7h",
+          "sourceLine": 2,
+          "audioFile": "voice/b02-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "title": "Pursuit",
+      "trigger": {
+        "condition": "wanted level >=4 during travel",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "I see them!",
+          "sourceGenerationId": "LQN6n0qj1SFJCTzjTDIN",
+          "sourceLine": 3,
+          "audioFile": "voice/b03-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Then why are there more of them?!",
+          "sourceGenerationId": "VWrbNEgRGyfWnxUave7h",
+          "sourceLine": 3,
+          "audioFile": "voice/b03-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "title": "Safehouse",
+      "trigger": {
+        "condition": "after resting, bond >=40",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You snore.",
+          "sourceGenerationId": "LQN6n0qj1SFJCTzjTDIN",
+          "sourceLine": 4,
+          "audioFile": "voice/b04-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You commit felonies. Nobody's perfect.",
+          "sourceGenerationId": "VWrbNEgRGyfWnxUave7h",
+          "sourceLine": 4,
+          "audioFile": "voice/b04-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "title": "Rich",
+      "trigger": {
+        "condition": "cash + savings >=100000",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "We could buy anything we want.",
+          "sourceGenerationId": "LQN6n0qj1SFJCTzjTDIN",
+          "sourceLine": 5,
+          "audioFile": "voice/b05-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Buy some common sense. We're running low.",
+          "sourceGenerationId": "VWrbNEgRGyfWnxUave7h",
+          "sourceLine": 5,
+          "audioFile": "voice/b05-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "title": "Injured",
+      "trigger": {
+        "condition": "health <20",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "It's just a scratch.",
+          "sourceGenerationId": "ysyIojFiJYnsG6gnCCYI",
+          "sourceLine": 1,
+          "audioFile": "voice/b06-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "John, your shirt's a different fucking color.",
+          "sourceGenerationId": "kcboK911zfx3L5xtzwSI",
+          "sourceLine": 1,
+          "audioFile": "voice/b06-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "title": "Bad Score",
+      "trigger": {
+        "condition": "after compromised heist, bond >=40",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Well, that went to shit.",
+          "sourceGenerationId": "ysyIojFiJYnsG6gnCCYI",
+          "sourceLine": 2,
+          "audioFile": "voice/b07-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Yeah. But we're both here. Start with that.",
+          "sourceGenerationId": "kcboK911zfx3L5xtzwSI",
+          "sourceLine": 2,
+          "audioFile": "voice/b07-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "title": "Payday",
+      "trigger": {
+        "condition": "after successful heist",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Now that's a payday.",
+          "sourceGenerationId": "ysyIojFiJYnsG6gnCCYI",
+          "sourceLine": 3,
+          "audioFile": "voice/b08-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Try not to spend it before we get home.",
+          "sourceGenerationId": "kcboK911zfx3L5xtzwSI",
+          "sourceLine": 3,
+          "audioFile": "voice/b08-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "title": "Phone",
+      "trigger": {
+        "condition": "after phone-related betrayal or secrecy",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You still mad about the phone?",
+          "sourceGenerationId": "ysyIojFiJYnsG6gnCCYI",
+          "sourceLine": 4,
+          "audioFile": "voice/b09-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "I'm mad you thought I was stupid enough not to notice.",
+          "sourceGenerationId": "kcboK911zfx3L5xtzwSI",
+          "sourceLine": 4,
+          "audioFile": "voice/b09-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "title": "Dinner",
+      "trigger": {
+        "condition": "after dinner action",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "I got us dinner.",
+          "sourceGenerationId": "ysyIojFiJYnsG6gnCCYI",
+          "sourceLine": 5,
+          "audioFile": "voice/b10-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "If that's another gas station sandwich, I'm leaving you.",
+          "sourceGenerationId": "kcboK911zfx3L5xtzwSI",
+          "sourceLine": 5,
+          "audioFile": "voice/b10-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "title": "Pigeon",
+      "trigger": {
+        "condition": "after pigeon encounter with spending and weapon/vehicle purchases; otherwise skip",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "What happened to all our money?",
+          "sourceGenerationId": "4ND1YX6G5Nql7qtFAcEp",
+          "sourceLine": 1,
+          "audioFile": "voice/b11-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You bought a gun, a car, and apparently a fucking pigeon.",
+          "sourceGenerationId": "1fPhF3J89mJ9bQLesdKx",
+          "sourceLine": 1,
+          "audioFile": "voice/b11-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "title": "Nobody",
+      "trigger": {
+        "condition": "after high wanted pursuit",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You ever miss being nobody?",
+          "sourceGenerationId": "4ND1YX6G5Nql7qtFAcEp",
+          "sourceLine": 2,
+          "audioFile": "voice/b12-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Sometimes. Nobody never had five cop cars following her.",
+          "sourceGenerationId": "1fPhF3J89mJ9bQLesdKx",
+          "sourceLine": 2,
+          "audioFile": "voice/b12-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "title": "Weird People",
+      "trigger": {
+        "condition": "after weird encounter",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "This town's got some weird-ass people.",
+          "sourceGenerationId": "4ND1YX6G5Nql7qtFAcEp",
+          "sourceLine": 3,
+          "audioFile": "voice/b13-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "John. We are the weird-ass people.",
+          "sourceGenerationId": "1fPhF3J89mJ9bQLesdKx",
+          "sourceLine": 3,
+          "audioFile": "voice/b13-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "title": "Following Us",
+      "trigger": {
+        "condition": "after Wrong Address or high heat",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You think somebody's following us?",
+          "sourceGenerationId": "4ND1YX6G5Nql7qtFAcEp",
+          "sourceLine": 4,
+          "audioFile": "voice/b14-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Don't know. But I'm getting tired of looking over my shoulder.",
+          "sourceGenerationId": "1fPhF3J89mJ9bQLesdKx",
+          "sourceLine": 4,
+          "audioFile": "voice/b14-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "title": "Scam Again",
+      "trigger": {
+        "condition": "after three prior investment scams; otherwise skip",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "I swear the guy sounded legit.",
+          "sourceGenerationId": "4ND1YX6G5Nql7qtFAcEp",
+          "sourceLine": 5,
+          "audioFile": "voice/b15-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "So did the last three assholes who took your money.",
+          "sourceGenerationId": "1fPhF3J89mJ9bQLesdKx",
+          "sourceLine": 5,
+          "audioFile": "voice/b15-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B16",
+      "title": "Driving",
+      "trigger": {
+        "condition": "after travel",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "How's my driving?",
+          "sourceGenerationId": "PYCWJkT618bUaRY1N8VW",
+          "sourceLine": 1,
+          "audioFile": "voice/b16-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "I miss walking.",
+          "sourceGenerationId": "wMJeVySRbMZOFGc1p821",
+          "sourceLine": 1,
+          "audioFile": "voice/b16-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "title": "Normal Jobs",
+      "trigger": {
+        "condition": "after legitimate job",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You think we'd be good at normal jobs?",
+          "sourceGenerationId": "PYCWJkT618bUaRY1N8VW",
+          "sourceLine": 2,
+          "audioFile": "voice/b17-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You'd get fired by lunch. I'd own the place by Friday.",
+          "sourceGenerationId": "wMJeVySRbMZOFGc1p821",
+          "sourceLine": 2,
+          "audioFile": "voice/b17-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B18",
+      "title": "Silence",
+      "trigger": {
+        "condition": "bond <35",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You haven't said a word all night.",
+          "sourceGenerationId": "PYCWJkT618bUaRY1N8VW",
+          "sourceLine": 3,
+          "audioFile": "voice/b18-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "I'm saving my breath.",
+          "sourceGenerationId": "wMJeVySRbMZOFGc1p821",
+          "sourceLine": 3,
+          "audioFile": "voice/b18-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B19",
+      "title": "Trust",
+      "trigger": {
+        "condition": "bond >=65",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "You know I've got your back, right?",
+          "sourceGenerationId": "PYCWJkT618bUaRY1N8VW",
+          "sourceLine": 4,
+          "audioFile": "voice/b19-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Yeah. Just don't make me regret it.",
+          "sourceGenerationId": "wMJeVySRbMZOFGc1p821",
+          "sourceLine": 4,
+          "audioFile": "voice/b19-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "B20",
+      "title": "Tomorrow",
+      "trigger": {
+        "condition": "chapter >=4, bond >=45",
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Tomorrow's gonna be better.",
+          "sourceGenerationId": "PYCWJkT618bUaRY1N8VW",
+          "sourceLine": 5,
+          "audioFile": "voice/b20-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "It better be. I'm running out of tomorrows.",
+          "sourceGenerationId": "wMJeVySRbMZOFGc1p821",
+          "sourceLine": 5,
+          "audioFile": "voice/b20-eve-01.mp3"
+        }
+      ]
+    }
+  ]
+}
