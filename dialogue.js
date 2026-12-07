@@ -38,7 +38,7 @@ function installDialogue(){
   if(s.dialogueSeen.includes(old))past.value=old;replayPast.disabled=!ready||!s.dialogueSeen.length;toggle.disabled=!ready;volume.disabled=!ready;
   status.textContent=ready?"JOHN / ASH · EVE / CALI":attempted?"Voice files not installed":"Checking voice files...";
  }
- function blocked(){return !$("intro").hidden||$("gameMenu").open||$("cityDialog").open||!!s.pending||s.ended}
+ function blocked(){return !!globalThis.GTXCinematicActive||!$("intro").hidden||$("gameMenu").open||$("cityDialog").open||!!s.pending||s.ended}
  function stopAudio(){seq++;clearTimeout(timer);timer=0;audioElement.onended=null;audioElement.onerror=null;audioElement.onplaying=null;audioElement.pause();duck(false)}
  function dismiss(heard=false){
   stopAudio();if(current&&owner===s){ensure();if(heard&&!s.dialogueSeen.includes(current.id))s.dialogueSeen.push(current.id);if(heard){s.dialogueResume=null;s.dialogueLastAction=s.actionCount||0;s.dialogueEvents=s.dialogueEvents.filter(x=>x!==current.id)}else if(!current.replay)s.dialogueResume={id:current.id,line:current.line};save()}
