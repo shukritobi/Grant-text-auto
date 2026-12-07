@@ -20,7 +20,7 @@ function installSoundBank(){
  const T=(type,a,b,d,v,delay=0)=>tone(type,a,b,d,v,delay);
  const N=(d,v,delay=0,f=2400)=>noise(d,v,delay,f);
  const voice=(k)=>{
-  if(!voicesOn||!enabled)return;
+  if(!voicesOn||!enabled||globalThis.GTXDialogueActive)return;
   const [words,rate,pitch]=GTX_VOICES[k];
   try{
    if(typeof speechSynthesis!=="undefined"&&typeof SpeechSynthesisUtterance!=="undefined"){
