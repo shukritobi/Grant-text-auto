@@ -20,7 +20,27 @@
       "id": "M01-C3-R",
       "file": "scenes/clips/m01-c3-r.mp4",
       "duration": 9.9
+    },
+    {
+      "id": "M02-INTRO",
+      "file": "scenes/clips/m02-intro.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M02-C1-R",
+      "file": "scenes/clips/m02-c1-r.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M02-C2-R",
+      "file": "scenes/clips/m02-c2-r.mp4",
+      "duration": 10.0
+    },
+    {
+      "id": "M02-C3-R",
+      "file": "scenes/clips/m02-c3-r.mp4",
+      "duration": 10.0
     }
   ],
-  "instructions": "Opening intro and Mission 1 decision clips registered. Add additional clips using stable outcome IDs."
+  "instructions": "Mission 1 and Mission 2 intro and outcome clips registered. Add additional clips using stable outcome IDs."
 }
