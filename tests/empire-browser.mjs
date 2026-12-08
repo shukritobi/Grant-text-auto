@@ -102,13 +102,13 @@ for(const width of [390,1280]){
   const old=await snap(page);
   await page.evaluate(()=>{s.seed=1;save()});
   await clickText(page,'#empireContent','Launch heist');
-  const won=await snap(page);assert.equal(won.empire.wins,old.empire.wins+1);
+  await page.getByRole('dialog',{name:'Heist result'}).getByRole('heading',{name:'SCORE COMPLETE'}).waitFor();await page.getByRole('dialog',{name:'Heist result'}).getByRole('button',{name:/Continue/}).click();const won=await snap(page);assert.equal(won.empire.wins,old.empire.wins+1);
   assert(await page.getByRole('button',{name:/Launch heist/}).isDisabled());
   await clickText(page,'#empireContent','Wait for crew');
   await page.evaluate(()=>{s.seed=127773;s.health=10;render()});
   const before=await snap(page);
   await clickText(page,'#empireContent','Launch heist');
-  const lost=await snap(page);assert.equal(lost.empire.losses,before.empire.losses+1);assert.equal(lost.health,1);
+  await page.getByRole('dialog',{name:'Heist result'}).getByRole('heading',{name:'SCORE COMPROMISED'}).waitFor();await page.getByRole('dialog',{name:'Heist result'}).getByRole('button',{name:/Continue/}).click();const lost=await snap(page);assert.equal(lost.empire.losses,before.empire.losses+1);assert.equal(lost.health,1);
   assert(lost.cash<before.cash);assert.equal(lost.empire.influence,before.empire.influence-1);
  });
  await check(width+'px: save and reload preserves empire',async()=>{
