@@ -62,7 +62,7 @@ for(const width of [390,1280]){
   assert.equal(await page.locator('.empire-nav button').count(),5);assert(await page.locator('.empire-balance').isVisible());assert.equal(await page.locator('.empire-nav button').evaluateAll(bs=>new Set(bs.map(b=>Math.round(b.getBoundingClientRect().top))).size),1);
  });
  await check(width+'px: property ownership, tier unlock, rent and resale',async()=>{
-  await switchView(page,'PROPERTIES');
+  await switchView(page,'PROPERTIES');assert.equal(await page.locator('.property-photo svg').count(),6);assert.equal(await page.locator('.empire-paging').count(),0);
   for(let i=0;i<5;i++)await clickText(page,'#empireContent','Buy property');
   let st=await snap(page);assert.equal(st.empire.owned.length,5);
   assert((await page.locator('#empireContent').innerText()).includes('12 unlocked'));
