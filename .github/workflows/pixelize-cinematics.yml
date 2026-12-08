@@ -1,0 +1,37 @@
+name: Optimize cinematic media
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'm*.mp4'
+      - 'GTXTA-Batch-06-Pixel-22-Videos.zip'
+      - 'scripts/pixelize_cinematics.py'
+permissions:
+  contents: write
+concurrency:
+  group: pixel-media
+  cancel-in-progress: true
+jobs:
+  pixelize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+      - name: Optimize and validate all available cinematics
+        run: python3 scripts/pixelize_cinematics.py
+      - name: Publish validated media to review branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No media changes"; exit 0; fi
+          git commit -m "Optimize GTXTA cinematic assets and update verified registry"
+          branch="pixel-media-ready-${GITHUB_SHA:0:12}"
+          git push origin HEAD:refs/heads/"$branch"
+          echo "Validated output branch: $branch" >> "$GITHUB_STEP_SUMMARY"
+          echo "Merge the review branch into main to trigger GitHub Pages deployment." >> "$GITHUB_STEP_SUMMARY"
