@@ -20,7 +20,7 @@ function installSoundBank(){
  const T=(type,a,b,d,v,delay=0)=>tone(type,a,b,d,v,delay);
  const N=(d,v,delay=0,f=2400)=>noise(d,v,delay,f);
  const voice=(k)=>{
-  if(!voicesOn||!enabled||globalThis.GTXDialogueActive)return;
+  if(!voicesOn||!enabled||globalThis.GTXMasterMuted||globalThis.GTXDialogueActive||globalThis.GTXCinematicActive)return;
   const [words,rate,pitch]=GTX_VOICES[k];
   try{
    if(typeof speechSynthesis!=="undefined"&&typeof SpeechSynthesisUtterance!=="undefined"){
@@ -34,7 +34,7 @@ function installSoundBank(){
   T("sawtooth",160,120,.28,.13);T("triangle",640,480,.3,.1);N(.16,.1,0,2800);
  };
  function effect(k){
-  if(!enabled)return;
+  if(!enabled||globalThis.GTXMasterMuted)return;
   if(GTX_VOICES[k]){voice(k);return}
   try{
    switch(k){
@@ -129,6 +129,6 @@ function GTX_REACTION(title,body,sound){
  if(/score complete|in the bag|pays you|cash/.test(t))foley.push("cashrustle","success");
  if(/score compromised|went sideways|injur/.test(t))foley.push("grunt","failsting");
  if(sound==="gun")foley.push("ricochet","burst","punch","door");
- if(foley.length)setTimeout(()=>fx(foley[Math.floor(Math.random()*foley.length)]),sound==="gun"?310:130);
- if(k){const variants={fuck:["fuck","damn","ohshit","notgood"],fuckyes:["fuckyes","hellyeah","jackpot","letsgo"],go:["go","move","down","run"],nooo:["nooo","whatthehell"],notgood:["notgood","damn","idiot"],letsgo:["letsgo","comeon","move"]};const list=variants[k]||[k];const line=(k==="fuckyes"||k==="nooo"||k==="fuck")&&Math.random()<.65?k:list[Math.floor(Math.random()*list.length)];setTimeout(()=>fx(line),sound==="gun"?950:300)}
+ const owner=s,pending=s.pending,stillCurrent=()=>s===owner&&s.pending===pending&&!globalThis.GTXMasterMuted&&!globalThis.GTXDialogueActive&&!globalThis.GTXCinematicActive;if(foley.length)setTimeout(()=>{if(stillCurrent())fx(foley[Math.floor(Math.random()*foley.length)])},sound==="gun"?310:130);
+ if(k){const variants={fuck:["fuck","damn","ohshit","notgood"],fuckyes:["fuckyes","hellyeah","jackpot","letsgo"],go:["go","move","down","run"],nooo:["nooo","whatthehell"],notgood:["notgood","damn","idiot"],letsgo:["letsgo","comeon","move"]};const list=variants[k]||[k];const line=(k==="fuckyes"||k==="nooo"||k==="fuck")&&Math.random()<.65?k:list[Math.floor(Math.random()*list.length)];setTimeout(()=>{if(stillCurrent())fx(line)},sound==="gun"?950:300)}
 }

@@ -3,16 +3,16 @@
 function installCinematics(){
  const scene=$("scene"),video=$("cinematicVideo"),controls=$("cinematicControls"),label=$("cinematicLabel"),skip=$("cinematicSkip");
  let failedClips=new Set();
- let clips=new Map(),active=null,timer=0,serial=0,owner=s,ready=false,gesture=false,scheduled=0;
+ let clips=new Map(),active=null,timer=0,serial=0,owner=s,ready=false,gesture=false,scheduled=0,lastPosition=0,lastProgress=0;
  function validFile(p){return typeof p==="string"&&/^scenes\/clips\/[a-zA-Z0-9_-]+\.mp4$/.test(p)}
- function cleanup(){clearTimeout(timer);serial++;video.onended=null;video.onerror=null;video.onplaying=null;video.pause();video.removeAttribute("src");video.load();video.hidden=true;controls.hidden=true;scene.classList.remove("cinematic-playing");globalThis.GTXCinematicActive=false}
- function finish(seen=true){if(!active)return;const previous=active;active=null;cleanup();if(!seen)failedClips.add(previous.id);if(owner===s){if(!seen){render();return;}if(previous.pending&&previous.pending===s.pending){previous.pending.cinematicSeen=true;save();render()}else if(previous.intro){if(!Array.isArray(s.cinematicIntros))s.cinematicIntros=[];if(!s.cinematicIntros.includes(previous.id))s.cinematicIntros.push(previous.id);save();render()}}}
+ function cleanup(){clearInterval(timer);serial++;video.onended=null;video.onerror=null;video.onplaying=null;video.pause();video.removeAttribute("src");video.load();video.hidden=true;controls.hidden=true;scene.classList.remove("cinematic-playing");globalThis.GTXCinematicActive=false}
+ function finish(seen=true){if(!active)return;const previous=active;active=null;cleanup();if(!seen)failedClips.add(previous.id);if(owner===s){if(!seen){if(previous.pending&&previous.pending===s.pending)previous.pending.cinematicSeen=true;save();render();return;}if(previous.pending&&previous.pending===s.pending){previous.pending.cinematicSeen=true;save();render()}else if(previous.intro){if(!Array.isArray(s.cinematicIntros))s.cinematicIntros=[];if(!s.cinematicIntros.includes(previous.id))s.cinematicIntros.push(previous.id);save();render()}}}
  function play(p,entry,intro=false){
-  owner=s;active={pending:intro?null:p,id:p.cinematic,intro};globalThis.GTXCinematicActive=true;const mine=++serial;
+  globalThis.GTXStopDialogue?.();owner=s;active={pending:intro?null:p,id:p.cinematic,intro};globalThis.GTXCinematicActive=true;const mine=++serial;
   video.muted=true;video.playsInline=true;video.loop=false;video.hidden=false;controls.hidden=false;scene.classList.add("cinematic-playing");label.textContent="CINEMATIC / "+p.cinematic;
   video.onended=()=>{if(mine===serial)finish()};video.onerror=()=>{if(mine===serial)finish(false)};
-  video.onplaying=()=>{if(mine!==serial)return;clearTimeout(timer);timer=setTimeout(finish,Math.max(8000,Math.min(120000,(Number.isFinite(video.duration)?video.duration:entry.duration||10)*1000+3000)))};
-  timer=setTimeout(()=>finish(false),15000);video.src=entry.file;scene.scrollIntoView?.({block:"nearest",behavior:"instant"});
+  video.onplaying=()=>{if(mine!==serial)return;lastProgress=performance.now();lastPosition=video.currentTime};
+  lastPosition=0;lastProgress=performance.now();timer=setInterval(()=>{if(mine!==serial||document.hidden)return;if(video.currentTime>lastPosition+.03){lastPosition=video.currentTime;lastProgress=performance.now()}else if(performance.now()-lastProgress>15000)finish(false)},500);video.src=entry.file;scene.scrollIntoView?.({block:"nearest",behavior:"instant"});
   video.play().catch(()=>{if(mine===serial)finish(false)});
  }
  globalThis.GTXPlayResultClip=p=>{
@@ -42,6 +42,6 @@ function installCinematics(){
  document.addEventListener("click",()=>{if($("intro").hidden){gesture=true;schedule()}});
  document.addEventListener("keydown",e=>{if(!e.repeat&&$("intro").hidden){gesture=true;schedule()}});
 
- async function load(){try{const response=await fetch("scenes/clips.json",{cache:"no-cache"});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.clips))return;for(const x of data.clips){if(/^M\d{2}-(?:INTRO|C[123]-[RSF])$/.test(x.id)&&validFile(x.file))clips.set(x.id,x)}ready=true;if(s.pending?.cinematic)render();schedule()}catch(e){}}
+ async function load(){try{const response=await fetch("scenes/clips.json",{cache:"no-cache"});if(!response.ok)return;const data=await response.json();if(!Array.isArray(data.clips))return;for(const x of data.clips){if(/^M\d{2}-(?:INTRO|C[123]-[RSF])$/.test(x.id)&&validFile(x.file))clips.set(x.id,x)}ready=true;if(s.pending?.cinematic&&!s.pending.cinematicSeen)render();schedule()}catch(e){}}
  load();
 }

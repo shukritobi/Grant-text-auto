@@ -4,7 +4,7 @@ function installDialogue(){
  const prefKey="gtxta-dialogue-prefs-v1";
  let prefs={on:true,volume:90};try{const p=JSON.parse(localStorage.getItem(prefKey)||"null");if(p){prefs.on=p.on!==false;prefs.volume=Number.isFinite(p.volume)?Math.max(0,Math.min(100,p.volume)):90}}catch(e){}
  const writePrefs=()=>{try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch(e){}};
- let library=new Map(),durations=new Map(),ready=false,attempted=false,current=null,owner=s,timer=0,delay=0,seq=0,userGesture=false,needsTap=false;
+ let library=new Map(),durations=new Map(),ready=false,attempted=false,current=null,owner=s,timer=0,delay=0,seq=0,userGesture=false,needsTap=false,pausedByUser=false,lastProgress=0,lastPosition=0,deadline=0,watchdog=0;
  const audioElement=new Audio();audioElement.preload="auto";audioElement.setAttribute("playsinline","");
  let speechGain=null,speechContext=null;
  const panel=el("section","dialogue-panel"),top=el("div","dialogue-top"),speaker=el("strong","dialogue-speaker"),progress=el("span","dialogue-progress"),subtitle=el("div","dialogue-text"),buttons=el("div","dialogue-actions"),playBtn=el("button","small","PLAY"),replayBtn=el("button","small","REPLAY"),skipBtn=el("button","small","SKIP");
@@ -39,8 +39,8 @@ function installDialogue(){
   if(s.dialogueSeen.includes(old))past.value=old;replayPast.disabled=!ready||!s.dialogueSeen.length;toggle.disabled=!ready;volume.disabled=!ready;
   status.textContent=ready?"JOHN / ASH · EVE / CALI":attempted?"Voice files not installed":"Checking voice files...";
  }
- function blocked(){return !!globalThis.GTXCinematicActive||!$("intro").hidden||$("gameMenu").open||$("cityDialog").open||!!s.pending||s.ended}
- function stopAudio(){seq++;clearTimeout(timer);timer=0;audioElement.onended=null;audioElement.onerror=null;audioElement.onplaying=null;audioElement.pause();duck(false)}
+ function blocked(){return !!globalThis.GTXCinematicActive||!$("intro").hidden||$("gameMenu").open||$("cityDialog").open||!!s.pending||(s.ended&&!s.empire?.active)||!!document.querySelector("dialog.heist-dialog[open],dialog.gang-report[open]")}
+ function stopAudio(){seq++;clearTimeout(timer);clearInterval(watchdog);timer=0;audioElement.onended=null;audioElement.onerror=null;audioElement.onplaying=null;audioElement.onwaiting=null;audioElement.ontimeupdate=null;audioElement.pause();duck(false)}
  function dismiss(heard=false){
   stopAudio();if(current&&owner===s){ensure();if(heard&&!s.dialogueSeen.includes(current.id))s.dialogueSeen.push(current.id);if(heard){s.dialogueResume=null;s.dialogueLastAction=s.actionCount||0;s.dialogueEvents=s.dialogueEvents.filter(x=>x!==current.id)}else if(!current.replay)s.dialogueResume={id:current.id,line:current.line};save()}
   current=null;needsTap=false;panel.hidden=true;refreshSettings();
@@ -51,18 +51,18 @@ function installDialogue(){
   const scene=library.get(current.id);if(!scene||current.line>=scene.lines.length){dismiss(true);return}
   stopAudio();const n=++seq,line=scene.lines[current.line];
   speaker.textContent=line.speaker.toUpperCase();speaker.dataset.speaker=line.speaker;subtitle.textContent=line.subtitle;progress.textContent=(current.line+1)+" / "+scene.lines.length;panel.hidden=false;
-  playBtn.textContent="PAUSE";needsTap=false;
+  playBtn.textContent="PAUSE";needsTap=false;pausedByUser=false;
   if(!current.replay){s.dialogueResume={id:current.id,line:current.line};save()}
   function next(){if(n!==seq||!current)return;current.line++;prepareLine()}
-  function textFallback(){if(n!==seq||!current)return;duck(false);playBtn.textContent="PLAY";timer=setTimeout(next,Math.max(1400,Math.min(8500,(durations.get(line.audioFile)||line.subtitle.split(/\s+/).length*.40)*1000+250)))}
+  let fallback=false;function textFallback(){if(n!==seq||!current||fallback||pausedByUser||needsTap)return;fallback=true;clearTimeout(timer);clearInterval(watchdog);audioElement.onended=null;audioElement.onplaying=null;audioElement.onerror=null;audioElement.pause();duck(false);playBtn.textContent="PLAY";timer=setTimeout(next,Math.max(1400,Math.min(8500,(durations.get(line.audioFile)||line.subtitle.split(/\s+/).length*.40)*1000+250)))}
   audioElement.src=line.audioFile;
-  audioElement.onended=()=>{if(n!==seq)return;timer=setTimeout(next,140)};
+  audioElement.onended=()=>{if(n!==seq||fallback)return;clearTimeout(timer);clearInterval(watchdog);timer=setTimeout(next,120)};
   audioElement.onerror=textFallback;
-  audioElement.onplaying=()=>{if(n!==seq)return;clearTimeout(timer);duck(true);playBtn.textContent="PAUSE";needsTap=false};
+  audioElement.onplaying=()=>{if(n!==seq||fallback||pausedByUser)return;clearTimeout(timer);lastProgress=performance.now();lastPosition=audioElement.currentTime;duck(true);playBtn.textContent="PAUSE";needsTap=false};
   setupAudio();
   if(typeof speechSynthesis!=="undefined")speechSynthesis.cancel();
-  audioElement.play().catch(err=>{if(n!==seq)return;duck(false);if(err.name==="NotAllowedError"){needsTap=true;playBtn.textContent="PLAY";return}textFallback()});
-  timer=setTimeout(()=>{if(n===seq&&audioElement.paused&&!needsTap)textFallback()},6000);
+  lastProgress=performance.now();lastPosition=0;audioElement.play().catch(err=>{if(n!==seq||fallback||pausedByUser)return;duck(false);if(err.name==="NotAllowedError"){needsTap=true;playBtn.textContent="PLAY";return}textFallback()});
+  watchdog=setInterval(()=>{if(n!==seq||fallback||pausedByUser||needsTap||document.hidden)return;if(audioElement.currentTime>lastPosition+.03){lastPosition=audioElement.currentTime;lastProgress=performance.now()}else if(performance.now()-lastProgress>10000)textFallback()},500);
  }
  function start(id,line=0,replay=false){if(!library.has(id)||blocked()||!prefs.on)return false;if(current)dismiss(false);owner=s;current={id,line,replay};prepareLine();return true}
  function queue(id){ensure();if(!s.dialogueSeen.includes(id)&&!s.dialogueEvents.includes(id)){s.dialogueEvents.push(id);save()}}
@@ -81,7 +81,7 @@ function installDialogue(){
  function eligible(id){
   switch(id){case "B03":return s.heat>=4;case "B04":return s.bond>=40;case "B05":return s.cash+s.bank>=100000;case "B06":return s.health<20;case "B07":return s.bond>=40;case "B12":return s.heat>=4;case "B18":return s.bond<35;case "B19":return s.bond>=65;case "B20":return s.idx>=12&&s.bond>=45;default:return true}
  }
- function tick(){
+ globalThis.GTXStopDialogue=()=>{if(current)dismiss(false)};function tick(){
   if(owner!==s){stopAudio();current=null;owner=s;panel.hidden=true;refreshSettings()}
   ensure();if(!ready||!prefs.on||!userGesture||blocked()){if(current)dismiss(false);return}
   if(current)return;
@@ -89,13 +89,13 @@ function installDialogue(){
   if(resume&&library.has(resume.id)&&!s.dialogueSeen.includes(resume.id)&&resume.line<library.get(resume.id).lines.length){
    const scene=library.get(resume.id);if(scene.trigger.beforeMission&&scene.trigger.beforeMission!==s.idx+1){s.dialogueResume=null;save()}else if(eligible(resume.id)){start(resume.id,resume.line);return}else{s.dialogueResume=null;save()}
   }
-  for(const scene of library.values()){if(scene.trigger.beforeMission===s.idx+1&&s.loc===missions[s.idx][1]&&!s.dialogueSeen.includes(scene.id)){start(scene.id);return}}
+  for(const scene of library.values()){if(scene.trigger.beforeMission===s.idx+1&&s.loc===missions[s.idx]?.[1]&&!s.dialogueSeen.includes(scene.id)){start(scene.id);return}}
   context();if((s.actionCount||0)-s.dialogueLastAction<2)return;
   const id=s.dialogueEvents.find(x=>library.has(x)&&!s.dialogueSeen.includes(x)&&eligible(x));
   if(id)start(id);
  }
- function schedule(){clearTimeout(delay);delay=setTimeout(tick,600)}
- playBtn.onclick=()=>{if(!current)return;userGesture=true;if(!audioElement.paused&&!needsTap){audioElement.pause();clearTimeout(timer);duck(false);playBtn.textContent="PLAY";return}prepareLine()};
+ function schedule(){if(delay)return;delay=setTimeout(()=>{delay=0;tick()},250)}
+ playBtn.onclick=()=>{if(!current)return;userGesture=true;if(!audioElement.paused&&!needsTap){pausedByUser=true;audioElement.pause();clearTimeout(timer);duck(false);playBtn.textContent="PLAY";return}if(pausedByUser){pausedByUser=false;lastProgress=performance.now();setupAudio();audioElement.play().catch(()=>prepareLine());return}prepareLine()};
  replayBtn.onclick=()=>{if(current){current.line=0;prepareLine()}};
  skipBtn.onclick=()=>{dismiss(true);schedule()};
  toggle.onclick=()=>{prefs.on=!prefs.on;writePrefs();if(!prefs.on&&current)dismiss(false);refreshSettings();schedule()};
