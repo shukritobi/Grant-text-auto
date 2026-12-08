@@ -9,6 +9,8 @@ on:
       - 'index.html'
       - 'endgame.css'
       - 'expansion.js'
+      - 'artwork-loader.js'
+      - 'artwork/**'
       - '.github/workflows/empire-browser.yml'
 permissions:
   contents: read

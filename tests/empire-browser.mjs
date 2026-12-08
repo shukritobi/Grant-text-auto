@@ -1,6 +1,8 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 
+import fs from 'node:fs';
+const artManifest=fs.existsSync('artwork/manifest.json')?JSON.parse(fs.readFileSync('artwork/manifest.json','utf8')):null;
 const browser=await chromium.launch({headless:true});
 const base='http://127.0.0.1:8765';
 let failures=[];
@@ -15,10 +17,16 @@ async function setup(page){
  await page.waitForFunction(()=>typeof globalThis.GTXMarketPrice==='function');
  if(await page.locator('#intro').isVisible())await page.locator('#silent').click();
  await page.waitForFunction(()=>document.querySelector('#intro').hidden);
+ if(artManifest)await page.waitForFunction(()=>globalThis.GTXArt?.has('artwork/properties/property-00.webp'));
+}
+async function loaded(page,selector,count=1){
+ const images=page.locator(selector);
+ assert.equal(await images.count(),count,selector);
+ for(const img of await images.all()){await img.evaluate(e=>{e.loading='eager'});await img.evaluate(e=>e.decode());assert(await img.evaluate(e=>e.naturalWidth>0),selector)}
 }
 async function ending(page,cash=100000000){
  await page.evaluate(cash=>{s=validate({...fresh(),idx:missions.length,ended:{title:'Daylight',desc:'Test completed story.',type:'truth'},cash,stock:5});document.querySelector('#intro').hidden=true;render()},cash);
- await page.getByRole('dialog',{name:'Campaign complete'}).waitFor({state:'visible'});
+ await page.getByRole('dialog',{name:'Campaign complete'}).waitFor({state:'visible'});if(artManifest)await loaded(page,'dialog[aria-label="Campaign complete"] .game-art');
  await page.getByRole('button',{name:/Continue in Empire Mode/}).click();
  await page.locator('#empireContent').waitFor({state:'visible'});assert(!(await page.locator('#cityDialog').isVisible()));
 }
@@ -28,6 +36,11 @@ for(const width of [390,1280]){
  const page=await context.newPage();const errors=[];
  page.on('pageerror',e=>errors.push(e.message));
  await setup(page);
+ if(artManifest)await check(width+'px: imported artwork registry and all WebP decodes',async()=>{
+ assert.equal(artManifest.assets.length,318);
+ const failures=await page.evaluate(async assets=>{let bad=[];for(let i=0;i<assets.length;i+=12)await Promise.all(assets.slice(i,i+12).map(async a=>{try{const im=new Image();im.src=a.path;await im.decode();if(im.naturalWidth!==a.width||im.naturalHeight!==a.height)bad.push(a.path)}catch(e){bad.push(a.path)}}));return bad},artManifest.assets);
+ assert.deepEqual(failures,[]);
+ });
  await check(width+'px: menu, mute, activity log and layout',async()=>{
   await page.locator('#menuOpen').click();
   assert(await page.locator('.settings-group').count()>=4);
@@ -45,7 +58,7 @@ for(const width of [390,1280]){
   await page.locator('#cityOpen').click();
   await page.locator('#tabs').getByRole('button',{name:'ENCOUNTERS',exact:true}).click();
   await clickText(page,'#side','Explore the district');
-  await page.locator('#eventModal.city-event').waitFor({state:'visible'});
+  await page.locator('#eventModal.city-event').waitFor({state:'visible'});if(artManifest)await loaded(page,'#eventModal .game-art');
   assert.equal(await page.locator('#eventModal .eventbox').evaluate(e=>getComputedStyle(e).backgroundColor),'rgb(229, 220, 243)');
   await page.locator('#eventModal .choice').last().click();
   await page.locator('#eventModal.city-event').waitFor({state:'visible'});
@@ -62,7 +75,7 @@ for(const width of [390,1280]){
   assert.equal(await page.locator('.empire-nav button').count(),5);assert(await page.locator('.empire-balance').isVisible());assert.equal(await page.locator('.empire-nav button').evaluateAll(bs=>new Set(bs.map(b=>Math.round(b.getBoundingClientRect().top))).size),1);
  });
  await check(width+'px: property ownership, tier unlock, rent and resale',async()=>{
-  await switchView(page,'PROPERTIES');assert.equal(await page.locator('.property-photo svg').count(),6);assert.equal(await page.locator('.empire-paging').count(),0);
+  await switchView(page,'PROPERTIES');assert.equal(await page.locator('.property-photo svg').count(),6);if(artManifest)await loaded(page,'.property-photo .game-art',6);assert.equal(await page.locator('.empire-paging').count(),0);
   for(let i=0;i<5;i++)await clickText(page,'#empireContent','Buy property');
   let st=await snap(page);assert.equal(st.empire.owned.length,5);
   assert((await page.locator('#empireContent').innerText()).includes('12 unlocked'));
@@ -89,13 +102,13 @@ for(const width of [390,1280]){
   await page.locator('#empireContent select').selectOption('4');
   await clickText(page,'#empireContent','Purchase loadout');await clickText(page,'#empireContent','Power rating 0/5');
   const next=await snap(page);assert.equal(next.empire.weapon,4);assert.equal(next.empire.upgrades[4][0],1);assert.equal(next.gun,before.gun);
-  assert(await page.locator('.weapon-table svg').isVisible());
+  if(artManifest){await loaded(page,'.weapon-table .game-art');await loaded(page,'#empireContent img[src*="/armor/"]')}else assert(await page.locator('.weapon-table svg').isVisible());
  });
  await check(width+'px: heist success, failure, costs, three-member cap',async()=>{
   await page.evaluate(()=>{s.empire.influence=100;s.empire.wins=40;s.hour=3;render()});
   await switchView(page,'HEISTS');
   assert.equal(await page.locator('#empireContent select option').count(),12);
-  await page.locator('#empireContent select').selectOption('11');
+  await page.locator('#empireContent select').selectOption('11');if(artManifest){await loaded(page,'#empireContent img[src*="/heists/"]');await loaded(page,'.crew-art-row .game-art',18)}
   for(let i=0;i<3;i++)await page.locator('#empireContent input[type=checkbox]').nth(i).check();
   await page.locator('#empireContent input[type=checkbox]').nth(3).click();
   assert.equal(await page.locator('#empireContent input:checked').count(),3);
