@@ -1,0 +1,3822 @@
+{
+  "version": 1,
+  "count": 318,
+  "assets": [
+    {
+      "path": "artwork/armor/armor-00.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 29980,
+      "source_bytes": 1612068,
+      "sha256": "7c2f8c7fd0b128ab84383c9aeb47a0b50bcd9b383e01096ec4554f43b1459131",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/armor/armor-01.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 45404,
+      "source_bytes": 2495157,
+      "sha256": "88613a9f3772aed9773992432e88625df86ddc44143e4ec3d128514b945cae77",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/armor/armor-02.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 32696,
+      "source_bytes": 1691840,
+      "sha256": "04c03b1f10f27d32a63992a42786916facf284c97a4e19321823b72e8041d779",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/armor/armor-03.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 35428,
+      "source_bytes": 1790592,
+      "sha256": "cfad29708aef1192350f21d6d8f65204e1db2897260161abc7ba1fb72f5a5ea3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/armor/armor-04.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 31940,
+      "source_bytes": 1800366,
+      "sha256": "07862a1e79f47b17e09483cd81ac033a7b736dc691d66f9c30c83ddbfbb3d919",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/armor/armor-05.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 38728,
+      "source_bytes": 1910966,
+      "sha256": "2b015518658a211cd4f4be05dbebc4d03007cb7c2c179847fb200e3ddb909f6e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-00.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 18644,
+      "source_bytes": 1712990,
+      "sha256": "3a5242f7e311f8cf8b0be94fea4882fb6f44df8630c59d0444cf91d8982e470f",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-01.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 17862,
+      "source_bytes": 1629337,
+      "sha256": "8ea4a429955fb4650da6a27ac77a0e7e0076844a0d40505fb13448e3da2f144f",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-02.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 19640,
+      "source_bytes": 1808902,
+      "sha256": "f7ffce2e11067526abd464bab2c439e9ee582c52c80957e31d578a89dc33496d",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-03.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 23608,
+      "source_bytes": 2534655,
+      "sha256": "754e262d81f5c3e634b03ac111b7cb412fcbb08da7703466ba66e863b106379e",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-04.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 28040,
+      "source_bytes": 2477226,
+      "sha256": "cbc6a598b7ab996bfae119e691e9b73328cc76638be4dd4c82aa256091f5d8f4",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-05.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 22772,
+      "source_bytes": 2227422,
+      "sha256": "0cd8904cc5979e093bb3e99a09fc9ad3146bb7633b8b3271a3677b97ede6c150",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-06.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 26202,
+      "source_bytes": 2336415,
+      "sha256": "2d28dddbe68b4e30d3ad6888086bec617836842daaf8d1591dbc8f663f1df13b",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-07.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 19904,
+      "source_bytes": 1703384,
+      "sha256": "bd7029fa3c0916fdb7c4bb9812445588a2c7b62cdda90f756f1796c74e0cb619",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-08.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 28610,
+      "source_bytes": 2743704,
+      "sha256": "8718c2cec2d4d17d575c4036e6af10bd49482c5d5fe8be271509cdd68b773f95",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-09.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 18188,
+      "source_bytes": 1615111,
+      "sha256": "06ed19cf6990e7af1e0ee154144371ea16b70174c5ee9ab2e1da8145260c7963",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-10.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 24234,
+      "source_bytes": 2357557,
+      "sha256": "e5e41fa11e4d804245a4356cdf68ec8a97719624b0f24723014568a5e0379abb",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-11.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 20948,
+      "source_bytes": 1728442,
+      "sha256": "a689d0eed7801fc8b2d0e56dd2c98b7df81462a853307b2fd920c0cad58af1df",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-12.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 21830,
+      "source_bytes": 1892311,
+      "sha256": "c16dafd1a814a6bd210ed772a7a0df5b0b6478ad04d3081c74829bd6f66e0240",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-13.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 19640,
+      "source_bytes": 1831071,
+      "sha256": "f126ea6d1ff439f4702183dcab5e98217e0b208626de6a1d4b66158c6ef22109",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-14.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 17958,
+      "source_bytes": 1676977,
+      "sha256": "c7457ad8513972c1d826fcf5250ce5ea1ff201ba71cfee758d93d2a55472750d",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-15.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 22244,
+      "source_bytes": 2181445,
+      "sha256": "78f8cd418bc35d05b5471cf12098a91507423696a3c4bc526c5f0a6fc80c3828",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-16.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 19718,
+      "source_bytes": 1646862,
+      "sha256": "a1f9ea65c9097e7263cea7fde5626abd1d502b04610756fbc313208af67908f1",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/crew/crew-17.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 23616,
+      "source_bytes": 2529297,
+      "sha256": "eb3e309a4cce3ee304ed47af76416727e594172dd593f54d89dc4319915fff2b",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/districts/district-00.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 122154,
+      "source_bytes": 3107285,
+      "sha256": "95e70bc4f7716c62f7c890ce967da6900c0178a326cdc5ed26e163e1fac6e915",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/districts/district-01.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 142404,
+      "source_bytes": 2994574,
+      "sha256": "97570ce9d236b0ec812135a695c99205b1e3d8172ccb98b7adbbf0fcc136190e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/districts/district-02.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 153232,
+      "source_bytes": 3621764,
+      "sha256": "dbd98669158a667896bc69b307d6da83913b5032fe11b362d0f43120170511fb",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/districts/district-03.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 125106,
+      "source_bytes": 3127949,
+      "sha256": "e69ed1f88fe1dd57b557e9e4a41c8761816fec44044e96964019113317468e0b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/districts/district-04.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 113350,
+      "source_bytes": 2660942,
+      "sha256": "84a3787bc3385fc6b8a865e7d10dbaf19a49f21969bda25b694f34e75b21978a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/districts/district-05.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 100672,
+      "source_bytes": 2533509,
+      "sha256": "e452c0302edc2554e30d9154e514bbdc8190cf7f44eb73cb194caac6b263ce0e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 53010,
+      "source_bytes": 2518935,
+      "sha256": "43e53bb93fa84b0224f69376fa8dfcc1b2e2420d9ff349d6c189b06ce856eb07",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68624,
+      "source_bytes": 2753089,
+      "sha256": "604372da1f0c0a75d0c48d1223a41dfbf33853993f9011b29a3a1498e5efb7aa",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66494,
+      "source_bytes": 2908255,
+      "sha256": "a87fea76fe075cb05abe18aefa99c336cd7c5e3c8c81c852e023861243d553c6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58400,
+      "source_bytes": 2648069,
+      "sha256": "a85c262f442aee33d1addce86ee8f12d6fd9067550df4194df167f4934beecdf",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70414,
+      "source_bytes": 3112645,
+      "sha256": "a882da3c03120b3f73891b3906c5b9d694c5cee7faab684cdc979dfaed941d20",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68502,
+      "source_bytes": 3082804,
+      "sha256": "6df5147ac60131036e1745796c497693b34ecda0aa16ca48a64aa7105a97429a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70760,
+      "source_bytes": 3404787,
+      "sha256": "71facc9dd551cf062a5fc3c8091c7281c638a0f2ce4a6ec1822dded788c41298",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59206,
+      "source_bytes": 2675757,
+      "sha256": "c90752c73bad4ff47ef0e850dee5332aa694e5f9404305e4b6e216cda795152e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72590,
+      "source_bytes": 3324274,
+      "sha256": "701f19baf7068274952c4203b6e6f855b7a4530c878190eaf3b5bde99d525161",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63984,
+      "source_bytes": 3001818,
+      "sha256": "b2065df1148825dc8a99a6154769d74c9ef7f3599165c90310a79da5aef8c2ba",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71360,
+      "source_bytes": 3012210,
+      "sha256": "282562c888f630d56f31544ce77a34ec087f185378c800f25adc36095a1ce26c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61884,
+      "source_bytes": 2615249,
+      "sha256": "3713b5c2fee556925c310013607d98411e55e9a9c86220f9e9f96d0ca3f92f40",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66760,
+      "source_bytes": 2854778,
+      "sha256": "7a6f28b2961e071d0f60ba1a6f5a9172f01818329862708507b82b4d5f887ccd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 74442,
+      "source_bytes": 3141661,
+      "sha256": "ae6b1a0e7e5193fb3a747b0e395243920317c95457764ec7f613179bf5ffee4f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62092,
+      "source_bytes": 2571671,
+      "sha256": "c89fbe156b4a32a262fb4a33d7530cd14acad952c97a94d3fc17df7314f92c19",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67218,
+      "source_bytes": 3078910,
+      "sha256": "9a2821c2e30889f6a1cac28f6756b724b1329579a2c830cab3e8392c9b7e0852",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59728,
+      "source_bytes": 2576832,
+      "sha256": "fb0d80f2447243eaa677f62244f0948b2e254e78083e1ca5b4bff7187b02633a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68286,
+      "source_bytes": 3065034,
+      "sha256": "703ab9471904cd64b220f673b83f29897976258ae5e769cd3502f504c196ecc4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61980,
+      "source_bytes": 2933090,
+      "sha256": "d164969dfd3ebf5353efadbf7130581001ef87d60a8226032bd32470b8f2ee5d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76894,
+      "source_bytes": 3196579,
+      "sha256": "3829697deb02487b703c6aa7424e28f5c526f2ecafbb894c703b89314288dfed",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61664,
+      "source_bytes": 2737493,
+      "sha256": "8e0df2bd1cd2e0571768b14c58bdd767592d2a45a1b914fd195ca086d28abcaf",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63158,
+      "source_bytes": 2672976,
+      "sha256": "55320401c23f1fdd971dc4c72547047d858a97b8e95e82d5f35bb535c49e6df6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58004,
+      "source_bytes": 2415130,
+      "sha256": "0d0d628ceed71b4e406f07adf6994e70bc68815a46efad00da783aef6d574ef3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64916,
+      "source_bytes": 2805075,
+      "sha256": "59e01f85072fab469207879f490bbe9ae691e5c8c08c326a614bc5f3b9a3c1d8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/chase9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59972,
+      "source_bytes": 2766514,
+      "sha256": "e9f07562bd6fb753e98e7e80ca5c772575f53c2ff666c9c0e7a3c017a4190cc0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61452,
+      "source_bytes": 2727680,
+      "sha256": "73a7df739b1cba82570f01ce592c423d5e8d4f44149fd560d9e5f30edf613b2a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60550,
+      "source_bytes": 2613845,
+      "sha256": "fe3e054b16c84255a2479ebdc0e82580418156da64f628feca44718dbe7e506f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68566,
+      "source_bytes": 2727071,
+      "sha256": "c7a301e26148e46b35d7d3472ce624ed732f93df273a4992cc65f8e96df69e3c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64076,
+      "source_bytes": 2908539,
+      "sha256": "4ad037d1957e2143b70613a9806861232e1f435b08683b4b6341fa4fe0529251",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63270,
+      "source_bytes": 2745866,
+      "sha256": "4a668fd97d89d670e494d39bf1ee5fb58abfa147c249976963edf7e5058713ca",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60974,
+      "source_bytes": 2698118,
+      "sha256": "c97c06014982e183c8db8d756f7bb226f01ddc586224e0540b6c5fb5d50ca1f6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69540,
+      "source_bytes": 3161697,
+      "sha256": "7e3df73db97416c0e4cbb2a079bc6c99c8c1c6522037be17c2be58304e53c90e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66622,
+      "source_bytes": 3019062,
+      "sha256": "309f5904a6a98061154d89b6a89cf56dee957aeed998349aff3f1f0400c98a85",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65040,
+      "source_bytes": 2727233,
+      "sha256": "868646033b36fd6e60db56cdae4829f6684620d4254da49ffa7257f129f30c1d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60742,
+      "source_bytes": 2800812,
+      "sha256": "cd15437cdbe8522b1db42c83ace5443ad637499316db246456be6dc7c359a1b8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56850,
+      "source_bytes": 2529409,
+      "sha256": "b3c549484c0f8361df70d6dcb8d8a08c3ffc631f7be49f52e75c882b3cea0461",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56482,
+      "source_bytes": 2634307,
+      "sha256": "30267d353dec01a62fca953008df8289d3689313e352ff4ce6d463456c17dccc",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67380,
+      "source_bytes": 2792959,
+      "sha256": "99c2058b8be6a1d5524c12a36b8524f05a2d2af223e530a84a9894726e5b6174",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57196,
+      "source_bytes": 2394375,
+      "sha256": "6f07e5f5073621bce5619ac6f165b77b90920e3304522413c6b8f66c22145501",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59326,
+      "source_bytes": 2779822,
+      "sha256": "55d32021e53f161638f196bf57c59bcc7c6b01594299b0dc51045a138ef6449f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60834,
+      "source_bytes": 2654425,
+      "sha256": "17fa16e64168f5487feef58ccf83d12e591dc4e0fb6edd0d7c60cc779240d00c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 54574,
+      "source_bytes": 2579083,
+      "sha256": "6320f827afba6c3ab6c1eb618d7b8edbd0a95cacd350c5ef7055a7f453b3f481",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64284,
+      "source_bytes": 2893148,
+      "sha256": "18be6d7c2e6c52a193059263e0062994ea0439fae6c7931ce43ddcf764c5a2f4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61372,
+      "source_bytes": 2728488,
+      "sha256": "08abbdf6a164d683248b2fa8f58016009f120ee9efb491eab91502ae78cd9bf8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 51392,
+      "source_bytes": 2304233,
+      "sha256": "8577c70c489af74daa526d078865bb9b5b1ce2f319bf6236e3f63c8f0c61cf4c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65402,
+      "source_bytes": 3036761,
+      "sha256": "0d6d4bdd722cb96f46f9c1c1242756bb2ed0e5755192b5028b84b3adffa4ff8e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 78158,
+      "source_bytes": 3309683,
+      "sha256": "843a92535d77ea04a38b5cdeac640268818f61ff0865f4251ab341382946e068",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62202,
+      "source_bytes": 2847030,
+      "sha256": "75006c12b70d385d1ff420f9a2cede61562295b855f0fae29f9e1907cf658a4c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59044,
+      "source_bytes": 2783722,
+      "sha256": "cf249c9d2881bbbcec1e3d9af082e99c9b547a93dd1b122fe8484a188f247e7f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/clue9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69720,
+      "source_bytes": 3191867,
+      "sha256": "35b8546032c636ebcac118b835fe2259cfa3a1d3bad56727de04c59f4231c546",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62304,
+      "source_bytes": 2898393,
+      "sha256": "19204e6015ec24cf97c6c000f75b710c4c8b7b5bf7771075289d1cb7a2b19ad9",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60164,
+      "source_bytes": 2537128,
+      "sha256": "908160120753049ee2ba06d25efa770328253d3ab342cc5aeeccce7d383fa0ed",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64108,
+      "source_bytes": 2828318,
+      "sha256": "8486f72f06f0d12191ee168e86053ef168899c913b09b4048f3bcd433a15399b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63076,
+      "source_bytes": 2799710,
+      "sha256": "1191391076ebe6acb03df930d75ff3f795f1bf6671470a93c103d3eecc9d88e4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64684,
+      "source_bytes": 2788999,
+      "sha256": "22527857d2f0e1add3dbf355cf60ab8b8c4fd57b360cc741906ca107b8947abd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67094,
+      "source_bytes": 2912270,
+      "sha256": "5f2038bdf51c54f5b0b45fa159aa4e3c0468a17f5d728a6472e409f3a99b0f14",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69220,
+      "source_bytes": 3000780,
+      "sha256": "9dcd0bb223fee8f642e9a8a35173393a8459e45a3e2cb87f4be93a0d0f6cffde",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 51254,
+      "source_bytes": 2337899,
+      "sha256": "3cf36492e7de7eeacdb12551d5aea9b486e73c304aa77cefe5440766fddaf680",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67674,
+      "source_bytes": 3064441,
+      "sha256": "7a61bb6a49d1e9fe255d3ba6eb3e2db9e9d6a0eca6a81adfad39af579150fb75",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66208,
+      "source_bytes": 2917349,
+      "sha256": "9f82e9267b965f7f588b3dcefad95a00d708d8aa8460ee184dc2a09667d2501e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59606,
+      "source_bytes": 2739828,
+      "sha256": "0aaebfd89d5413049b56cb913f65862af4b98134bfa8e941c76c08b5c903815d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63776,
+      "source_bytes": 2930846,
+      "sha256": "10a13b8984d956ae611b0b698afc71117f954ac6f718156a405a158e6b43ff23",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58256,
+      "source_bytes": 2735248,
+      "sha256": "a906e4aea54a076b7ed525dd5d8ebce2f16e67fe5ca3c6245187fde5dc19544e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69026,
+      "source_bytes": 3243157,
+      "sha256": "9befe0a2a0dd945e4af9094f77e35d88ff211232007467b847e97ef28cffd5b1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62266,
+      "source_bytes": 2772341,
+      "sha256": "df51e02c7daf1ee593b15c8b049306f90e151883d6843d580d3d2c0a0e8925c8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 74646,
+      "source_bytes": 3363517,
+      "sha256": "84a176a1a53c8cb38a94c909194ec67e7b1433f1383db2deacded056d2f6c366",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 78450,
+      "source_bytes": 3109101,
+      "sha256": "7e2d6113760bd33ba2b1ffe1a54df991343e9c0473b1d74b2724358f3750c53c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70488,
+      "source_bytes": 2914303,
+      "sha256": "743b668cd4e189ba59ca14d33e0a1c715de995d5c11bca4ae49d5f27f349d41b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 51644,
+      "source_bytes": 2184540,
+      "sha256": "e68662e9f45ad1866ad4bae6741bb3359580adf50bbe4a0cc287595aa0aabb75",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58090,
+      "source_bytes": 2699289,
+      "sha256": "24b1ffed8295590477ad6b8329a60474ea8bc4eb282093f814ccfeb5759af86d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70400,
+      "source_bytes": 3051628,
+      "sha256": "b4df739ecf289724260d7bed7f845994b12be965a35e1cfe13dff7781e04a78a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73426,
+      "source_bytes": 3069273,
+      "sha256": "e46dba1d1a56b7b172c3ceebd00e179c5978c21aa8337b62973000209b0b8bdf",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64500,
+      "source_bytes": 2930413,
+      "sha256": "70076f74deb4dd4f23c5e3b3f9ed5d93db262e51bfddc96828aa92ef21fd2060",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57096,
+      "source_bytes": 2472631,
+      "sha256": "a04c87477cf173f5834bd7055852f5feb172fae01662307bfdad5fa54b200dcd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/help9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56926,
+      "source_bytes": 2592912,
+      "sha256": "8c399744866fee275a46f4dadaa1e1180342becf2ba4fb2dbde2d9a4d1922adb",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 79434,
+      "source_bytes": 3420239,
+      "sha256": "ae4954a6f5c1a63ec0e102234fcafc621fa799fa079da5c80a014367b2efd168",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72404,
+      "source_bytes": 3012781,
+      "sha256": "f1ad4e819469f2d646acbd30a9b403cbe0c38ce8232e3c30f32be5b0b5bc340c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73606,
+      "source_bytes": 3097963,
+      "sha256": "565912979fb6e3092c384d74311ddd563f6c0c26823c48fa60673cafac1abf3f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72672,
+      "source_bytes": 3263980,
+      "sha256": "ab117b699853f7781427adbde63cdcd74da84c268f379b4a4b1857231849abae",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 74832,
+      "source_bytes": 3296193,
+      "sha256": "0b88a232ceefc4d7e3d264509098909d577348701d48708bccc0dc4a11fb2bda",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 77884,
+      "source_bytes": 3337950,
+      "sha256": "74535f3a44643ff10dbb0086ceb8aa35719aa14e2df1bfc9b2454ca889b68cff",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61970,
+      "source_bytes": 3079326,
+      "sha256": "3a0b083f06d71c7d259b1f98357e40b5fea253ebf6049cd40c7bb07adf8d94c6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69870,
+      "source_bytes": 3027822,
+      "sha256": "9ee70a7c1cfe513d099a07d9187583bcf76c496d14d7fef00883c4758804409d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68716,
+      "source_bytes": 3021126,
+      "sha256": "30747c89f7aa64ce85caa841b5ebf376617c37806dae27ea68621f6a62cac612",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68656,
+      "source_bytes": 3131952,
+      "sha256": "bd5b4f96be440af6bcbad3826bd287d62b591705d2be4c4622cf141d9a1e2997",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62176,
+      "source_bytes": 2876656,
+      "sha256": "0e8a84b1e48c90dc07d0c413069e32784d4fe0d9fb4262a7d008eff68ba7d0b1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65970,
+      "source_bytes": 2921650,
+      "sha256": "f1f742c4e0568976bc4bde7dac862915560a08d551873e6818056b7cda36d542",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62268,
+      "source_bytes": 2618993,
+      "sha256": "8717b50ada6142500ec0963bac8544200d1f0e3002a2691d511a85a252bbc5f9",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67658,
+      "source_bytes": 3096992,
+      "sha256": "ed28b30d0f6cc770423dd29bfd4a2004893e70d2f31e99cf8a50194e470ee3c1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65478,
+      "source_bytes": 2905191,
+      "sha256": "e24ab1c47c64c3766464e370446b586c6ba1d574b92a95fea069d3ca47be851c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67616,
+      "source_bytes": 2807575,
+      "sha256": "6a213ed873e36218099d8946bfc333f880e2d91a1662b5a6edfb6b5f8b0a39eb",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64306,
+      "source_bytes": 3032982,
+      "sha256": "594797422de3920c7eae708bd45c629b31c10c6a0fb6386475ac344708f1417b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66882,
+      "source_bytes": 2985048,
+      "sha256": "b1a29d24156bac2b6cee92bdfcbcad56a3895e19956e6e7eb5132bef8c01ebcf",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59048,
+      "source_bytes": 2742602,
+      "sha256": "80aba90dd5a02cd74df4c1f98ea2615667817b94d2e6890fcd1cd56af15ec331",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67824,
+      "source_bytes": 2832607,
+      "sha256": "7517144649b9dfc86fc98f8bbd37f2ff5b519df0e90f561ed8073d763fe7a659",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59964,
+      "source_bytes": 2666152,
+      "sha256": "8509c701a4d42cf67b0ecc33bfa1ab3c1c8cac26d478a6bc87407962930398b1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65284,
+      "source_bytes": 2794713,
+      "sha256": "1bc256610cfaa086255d0e247fbbb75eee04ea52d914b23319eb70522dbab357",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67066,
+      "source_bytes": 2875676,
+      "sha256": "5218753b884fb12c9e1eeb0899d12ccb694d9223d0a9a6990043f013b7fa4cf4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61886,
+      "source_bytes": 2719511,
+      "sha256": "606db53766c2b283d3618e6aa79bda8e9d6802926c42d1fb69de04927eb09b0e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/money9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68660,
+      "source_bytes": 2981006,
+      "sha256": "f4afbcdf5b4cc0295bd49d6e85f5a7c8701d2a41c7a6830c55c91b39e553a8b7",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73640,
+      "source_bytes": 3093392,
+      "sha256": "cdcb6bd8e6f4fea25bbdf755387f233b28a2b7370b155d1c367a828ddf20ed69",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 50572,
+      "source_bytes": 2426453,
+      "sha256": "102fd76067797e822bb1ecfe35a9d82404ddd63ea2a488c53771440a921b14e7",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 53410,
+      "source_bytes": 2584555,
+      "sha256": "326c595d64e7ae0b90a4f6b6b52ffd90894ea7f7c43d3aaff1c0a3e0835b940e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 55066,
+      "source_bytes": 2660565,
+      "sha256": "40a7a720c9188fc50e28af7280fc7bcc0ba927a757f6548c3d5d34362ea0bf86",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68872,
+      "source_bytes": 3116250,
+      "sha256": "a11b1192664007039baf6bd784b40e81e7bd74ddc8a03b1bd9a66523e897b275",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67226,
+      "source_bytes": 2967321,
+      "sha256": "9bb3e40a224b81f2e8b9bd0fd86b074fc403be95880a8f58f31081a4a85a8e90",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66566,
+      "source_bytes": 2820052,
+      "sha256": "bfbfee0bf9dcbfc5fa07f16188087eb86464ada2d3b5c68275dceae77b192476",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56398,
+      "source_bytes": 2495419,
+      "sha256": "1f75658b6291f4432d1466d88cbaf55bfcc6be07de6c7e317fcffb8c781b03e0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63094,
+      "source_bytes": 3004090,
+      "sha256": "09f4b1a6c8e55fc14474958989da66c26415faeb0dae7c80c9cf1da785ea424e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69138,
+      "source_bytes": 3147199,
+      "sha256": "02c0b555d58adbcfa3520256214bc5b2fdd3bc8f8f0e636021e2437c1c9789ff",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65638,
+      "source_bytes": 2940452,
+      "sha256": "d13fd8fdd3b90ce05f3613203432cd37122f2320e2c5efcf92cca8752e31c23b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71386,
+      "source_bytes": 3198401,
+      "sha256": "7612707f7aaf282482bbac5ecf2616e103617fbe45686db58f02d6ed8789761d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 51420,
+      "source_bytes": 2626985,
+      "sha256": "3b78837eb0231cdfc79e32ae13a38d9b3b4bebfde2426da56a114d6af3838dd7",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67028,
+      "source_bytes": 3189580,
+      "sha256": "37814dc9fb30ac12e8746110e0e9d8a99be7947a83fffb2b2b32eed43983c04f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76234,
+      "source_bytes": 3183370,
+      "sha256": "c2ca130bccbd81176dbd5489d2aa4d191579319d226b2a34242acf1da78b2001",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 51748,
+      "source_bytes": 2307519,
+      "sha256": "eaac4fa7e014e850aeee512857f7407dfe1894970450671aca3eeb6cd642bdb0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59400,
+      "source_bytes": 2597849,
+      "sha256": "02d88c35a14f071126d38c68fb11e4ce912ee5368e5eb6bf90872311846b5e66",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65794,
+      "source_bytes": 3028897,
+      "sha256": "93a4a2c8c246783d7f5e1dc383540e7a5472ca4ff87890cdba24a4617301c165",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58910,
+      "source_bytes": 2588649,
+      "sha256": "b47aee90cad43fe22390a8744dbf1f7db052146285f135f5d2ce1e85674fd95d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58034,
+      "source_bytes": 2453166,
+      "sha256": "23b96ecc37c93ae5b15eee74dab297111171627503099598a7b22bb05e928bd8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58540,
+      "source_bytes": 2673789,
+      "sha256": "2640b6b4fc1736f0dd40581c164338abcd771918985aee924e47a665420ac4a4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61868,
+      "source_bytes": 2884149,
+      "sha256": "e33fb440c8dd80ef2d962bb1ef723c6c87b7b9594520961ff501ab4d3dbe353f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66586,
+      "source_bytes": 3064355,
+      "sha256": "ac839e7fbabee1913349baf092ca80acbfb965f46e7eaad2be5d987aae479c08",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63118,
+      "source_bytes": 2748872,
+      "sha256": "96aa72b3d56fd1126f9968a87553cc12645f41e13739129f70de9b7edf3f73db",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/mystery9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58982,
+      "source_bytes": 2723650,
+      "sha256": "7cb5cceca111951cd7f2f6273f1cb6e16ec56a5d4532be14ce1100608bf36dd6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 53882,
+      "source_bytes": 2337296,
+      "sha256": "6e2194af5bc67f84768caef41701d859a6f40650c146cb26ec6d983e81f138c7",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57760,
+      "source_bytes": 2466003,
+      "sha256": "20785696bf827bc5d00be4dd52471ea5baa7c9aaf29cf286d70dafdbb1eddfdb",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60650,
+      "source_bytes": 2627483,
+      "sha256": "83a5a421ff755792a4beb39b527ee5d6b54cfe5e54a710cdd31fc52de96c8bc3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59468,
+      "source_bytes": 2692651,
+      "sha256": "02f3db14996c8eeaef23adc23ea8c0c6e823739c28eeeb07fec1d4f8249780f1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56596,
+      "source_bytes": 2459549,
+      "sha256": "8f7e29efcb3d52827af93dacd7db4c33acb828eef91cb393a58954d2015682cc",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65400,
+      "source_bytes": 2852956,
+      "sha256": "fbeaa64d7bcc51b0c210e7a384b8ae6e5d4b1ab6c0a6d40fd32c6f182b8260fe",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68258,
+      "source_bytes": 3051903,
+      "sha256": "566c751975c1fedddd4a07a8e18f4ed67a3a7c4218912cf73038149d4a2ed6f4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67700,
+      "source_bytes": 2956325,
+      "sha256": "c4918f15cae93a266b11fe358c592e879b01e130581fa50b796a32c301276810",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62280,
+      "source_bytes": 2840941,
+      "sha256": "83bdede28d05fcaaa36aa0c3406f375bdc566ccc8da634703e241026f2557491",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67388,
+      "source_bytes": 2846539,
+      "sha256": "9dc5ad6449d8ec96d3a09716507d4560f35b327cbb19ebf8c5d87481edeab1f7",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59404,
+      "source_bytes": 2622962,
+      "sha256": "8aba3603c4626f6d86b0772fe8c2806a487ed057f52828c90b8aa82187a92494",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 75808,
+      "source_bytes": 3201940,
+      "sha256": "44774d1629b60a8b2172b184a4403e17727438b642b8b81728ed1a950df47ca2",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57224,
+      "source_bytes": 2388174,
+      "sha256": "aab5b509d21ec1b174feddb2d564acfff06d651c956130a881f4ba42012b665a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57774,
+      "source_bytes": 2515691,
+      "sha256": "37a08bc8ec69f4401d835c23c9f8463ab73495c31ed4ef61eeb82f8f1bd35f4d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66622,
+      "source_bytes": 3037325,
+      "sha256": "c841610dbb91fb01350b7ceb369dc96fd734e41b3c2ae24e6ad447ca96094a0f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64994,
+      "source_bytes": 2876146,
+      "sha256": "60d3239c962255123a3cf098e1c5fe009d9b59c5898401616370d5ef5bab3bbd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68414,
+      "source_bytes": 3012318,
+      "sha256": "a761befc1c05d19ab4ec90521b7f652713488813aa1149d04877d12e073ac983",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66204,
+      "source_bytes": 2937215,
+      "sha256": "9f66d754be4a0e759e9cc9126251a32fe7e69642675862d633412e8f4e36cfc2",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 78198,
+      "source_bytes": 3412282,
+      "sha256": "f9ad6a4239d82e42d872bf5efdb46a8e4769e3c9a055716bb1447f7ea5583f74",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 83850,
+      "source_bytes": 3431843,
+      "sha256": "e8b591e544dd25b9b1c022790b2cec51f2236f2ef4154cb84a9a1890963d53e4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63522,
+      "source_bytes": 2843881,
+      "sha256": "b190c9b5487671c47bcfc5ae06a90d4afe076bb1c24df3b0fc3a619d57d91a3c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70334,
+      "source_bytes": 3357281,
+      "sha256": "93b4358c9518d6ebdc2330de1ca62a6baa8b95fdf68bc784899b0dda64023e61",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61528,
+      "source_bytes": 2699778,
+      "sha256": "9820bf049e56e14020cf727d06dbafacd0e3f3c9186c5ee1f74463c33d3bc833",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62826,
+      "source_bytes": 2863420,
+      "sha256": "a83c7ae529608737017320bbeb75b957971461d5428220411637aeaaebe0d79c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/risk9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63528,
+      "source_bytes": 2956656,
+      "sha256": "234907c73c33ef47d75ba0c746267fdb7cb4fa4fdbfd851ed7eeaac990dc1c0a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 82600,
+      "source_bytes": 3507401,
+      "sha256": "41e1f458cd9edc7f7d41f16b140ab5296716d08149ae97ef32013011ef092df0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60308,
+      "source_bytes": 2540135,
+      "sha256": "30b2c8be78041b9a7c23255de4c354472257716f42768fbe34acc257323b67a2",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71624,
+      "source_bytes": 2901425,
+      "sha256": "72350bafda922c6ec573dddb4e23e381a9b7032961123b7f9222a9b96f2e7161",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73348,
+      "source_bytes": 3100111,
+      "sha256": "4a4d7fa42d737653d5860ae09a7507cfed2b46037ca751f2faf88afc607a4754",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76208,
+      "source_bytes": 3453705,
+      "sha256": "c3869d707a41327da1887e5d499dd24f53d6b4cf2b7972b8aa7e59bcd3267565",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 78056,
+      "source_bytes": 3125224,
+      "sha256": "f23548b4f343d2ec65b8b4f03285b7552bf61e3b4b86bb02d979eb6f3d6c59e6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71124,
+      "source_bytes": 3110426,
+      "sha256": "0cf8b9392eb1559eca4d192a6de43e53ab03e69a3082b3cdbfbce5975457c9c1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65720,
+      "source_bytes": 2821257,
+      "sha256": "1a8d5b7c5529ba9fdff4f7fab9ffb47f38d4f660384e8677af0a5ff2bc2e4906",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 75892,
+      "source_bytes": 3372364,
+      "sha256": "9f3b0913b5e196c6f56502acc72376e078eb402dafe3ef193c41a5e3121dd309",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 83488,
+      "source_bytes": 3535993,
+      "sha256": "3ec0da12d2b309b40103b1c7771d3473fc231be09f8f03dbcf6783fa854574b6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 78386,
+      "source_bytes": 3333720,
+      "sha256": "98f791e23c1c1206399a8e3d696c88cb9b8deafac718b76f293cc88eaca810fd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76940,
+      "source_bytes": 3266725,
+      "sha256": "bc903402b8c9176cae46acad08aac70de102ccae8d41e7f5a6df6a7c859c994d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76886,
+      "source_bytes": 3492957,
+      "sha256": "d8287190b0d7bee04e6b62e9d0b05b2362d7f282e7fbde768ded86b155f76511",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 78522,
+      "source_bytes": 3456450,
+      "sha256": "5124b87e0293d7b70711d77ccfd22534d05bcf01bb16a04849334c704a0e34ac",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73546,
+      "source_bytes": 3042801,
+      "sha256": "4d6172bb09d117156fcf6fb7cf57b600a0a2ca4d88106b4d1bcd3dab43be4f69",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63566,
+      "source_bytes": 2870386,
+      "sha256": "2238b31fc63117ec4c66fe08f288b108b2a38e10f56fff585817caecbf17a8fd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67326,
+      "source_bytes": 3170240,
+      "sha256": "db7b490ad92ff1305b46cd71b379881e40de020922b0a632d661c7492cc69d5c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64150,
+      "source_bytes": 2915050,
+      "sha256": "25c09b3a12a5cf045d027855ed374a1872a14c2948333455b44ac83dd53849da",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 84266,
+      "source_bytes": 3391699,
+      "sha256": "3af632aa61c9f07ceef3ac4c79af115bc501df65cc2c82ea73a1f703de6f8134",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64684,
+      "source_bytes": 2540744,
+      "sha256": "1a06c62efdc380577969c4749825b39b1fd98909ca237956169b7dcaeabcf71d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58666,
+      "source_bytes": 2590540,
+      "sha256": "301a0aa3ee1c6eebcc7ae251264988b3e530cefc8c3077a2cd9f61669d0f3fcf",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66750,
+      "source_bytes": 2887000,
+      "sha256": "9b9be370dffa0bd1274286f0cb9c0cbc552437d721ec98c4b1d647703e9dae04",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72284,
+      "source_bytes": 3050413,
+      "sha256": "662069dd5047bc149a7a3aca3418f1ff753b0d07aebf6cb3a546c3e981e41a27",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 77338,
+      "source_bytes": 3646204,
+      "sha256": "6ebd32903516b84221a7dbea58f2d3fc6257dab25bb39ce191945a1aa9406451",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/romance9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73092,
+      "source_bytes": 3311458,
+      "sha256": "52da776fe00bb9a8dd42438b4064cc104e514c67d2afc123113f5f59127db241",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird0.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72046,
+      "source_bytes": 2918344,
+      "sha256": "aa3ba7e2b132c3302fbfb84b5e3daeb2bd933c0e812c3d3ab0e820b972500099",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird1.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58792,
+      "source_bytes": 2703600,
+      "sha256": "ae2fac797c4e837e844a4da5c28444bdf3c58b66829350bd9a829ec2367ce21a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 75414,
+      "source_bytes": 3495015,
+      "sha256": "1b8294b242b3b4bb3d2e09b3384444a4a8e7e0495bc2a797bbae6e849e4ee246",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69326,
+      "source_bytes": 2876550,
+      "sha256": "23b121dcc2b95a6d13b24064a279736f7c54194b4ef547f39337e8553eaee4f4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62660,
+      "source_bytes": 2918676,
+      "sha256": "95760d5fda7dca9d83cb96ed4fc729ae30dfa0c659dd76afc906d915cd987e4d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69640,
+      "source_bytes": 3111945,
+      "sha256": "12c2b86f81a6b6cb755b036c929d4d11ca9537ad1ac13be736230b71e28dea5c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66494,
+      "source_bytes": 3051251,
+      "sha256": "ff37a689c439ee0f6010c19e558d210675c9183d3090d5a0494b9a8fc71ebcd1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68804,
+      "source_bytes": 3249132,
+      "sha256": "819c7ff11182a947336321194059287b6d4ca844f1d224b8113043c46c0b8277",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65738,
+      "source_bytes": 3024926,
+      "sha256": "90bb8ef96f0fcd11ba7200dbe036a7024d0dcb3913b7b418304803503d9fa4bd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59008,
+      "source_bytes": 2723252,
+      "sha256": "3844cd55724d4d6fc1b16ae17cdab345a17f0a691560b83b9c3d33ae9579e96f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76276,
+      "source_bytes": 3231022,
+      "sha256": "bb3021b073723ea8be5a08bac9f91902e5020b0fe631087f52bbcfed21be3a6a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64318,
+      "source_bytes": 2811543,
+      "sha256": "79ece12b0b0fd8da69a184b1d35a86534199abd28849697e620d101b240696e1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird2.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70162,
+      "source_bytes": 3129788,
+      "sha256": "c31949838790da7561ebe27b61eef54962232d41e3e2c310902c019a5a9d8a28",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68342,
+      "source_bytes": 3189380,
+      "sha256": "b31312296d3761a675cb9e09a662f4aaf777a5f98c3a16b68726b36ac58c0d9d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67174,
+      "source_bytes": 2959765,
+      "sha256": "525c281b826211fb55f8fa357ad96ce872a901491ef969fd218949bd3e6e0421",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63274,
+      "source_bytes": 2877780,
+      "sha256": "7e32f2c689a1d574d03150b876e0bb70273672f8f1643f49bf46b5ac20f5666d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70340,
+      "source_bytes": 3297952,
+      "sha256": "32fffa61a44750002bde2a92c2d073ab60f31f9aeac4ae14df6a0c5be3b79fec",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58054,
+      "source_bytes": 2715365,
+      "sha256": "87d6297736a8554cdda34bc59ad87616d85ba769bb33c1ba78561810373f687e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird3.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68936,
+      "source_bytes": 3108626,
+      "sha256": "3e4608699e982a9ac92e0b1f14431a428bef79ef6e152a112d173335fe32a608",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird4.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60114,
+      "source_bytes": 2697727,
+      "sha256": "e92c7e1ca71b6d2ace1e3d6fc56ce9ce9697b923559c962625db092b63ccc170",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird5.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70820,
+      "source_bytes": 3137818,
+      "sha256": "b89b3a14394859b27427e967145ba4a829613c436efa11b1c1851d63da1f4186",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird6.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56888,
+      "source_bytes": 2652566,
+      "sha256": "8636b8961a7e170dfe8a59a934a0ecb9d3a362ea260ca3a76c5395d25948dc76",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird7.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 49056,
+      "source_bytes": 2350465,
+      "sha256": "aac841d01a04f134a78ac7575a9d90f55dd6bf9205644d8b4de054735505cd06",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird8.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56750,
+      "source_bytes": 2478804,
+      "sha256": "be3224fcc7f34017c4c6425189b7a8bacba432a5432b182bfbf69f045808790c",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/encounters/weird9.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 52602,
+      "source_bytes": 2446104,
+      "sha256": "a5d9eaed74a83c29a2ad0ce6420cf5ffeb0893f1977c0ae835d8051dc66ed275",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-00.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 85172,
+      "source_bytes": 2827166,
+      "sha256": "1860e50f18d325f4a87d0198bf7b780ea24598aafbd0b428907dcbca695989d4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-01.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 115600,
+      "source_bytes": 3689819,
+      "sha256": "829f4662751cbb0a4d7beedc363a00acbc0b821376492ad48874455707dd5279",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-02.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 96096,
+      "source_bytes": 3410244,
+      "sha256": "8ba29baffe6621d3bd825ddad75e6c825ea8dc53f6b0b946e803e52d963af99a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-03.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 65348,
+      "source_bytes": 2373134,
+      "sha256": "f502fd84d264eba41d4fd3f7d18c0c1bcdb0e55bbb4a82095ddda02ad6117928",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-04.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 88920,
+      "source_bytes": 2994860,
+      "sha256": "7fcbc74830e978500263a025888bcb09af7ff1bbb388ecd9decf3e98038b6bd4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-05.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 95028,
+      "source_bytes": 3321289,
+      "sha256": "c66b644ca7b4a21d0ff4e819c88060637258cc025dad35f4dde6e9b036f34163",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-06.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 92862,
+      "source_bytes": 3109745,
+      "sha256": "6aa3244455ac6f37aeece38737f91e058803fef4175351bb36127b7f2198ac0d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-07.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 83014,
+      "source_bytes": 2544230,
+      "sha256": "60262d2f414b8950aecd357d1d47d5f039beb7ce402656a4f80d062302200e64",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-08.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 91024,
+      "source_bytes": 2963025,
+      "sha256": "b746630dbacc17464d2adba14d927b810b0968cf46f69f6c8fd37f375b7c90b1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-09.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 134898,
+      "source_bytes": 3694747,
+      "sha256": "74bdebb5e58dd5121dd8d5d66caca3ca3cfdaa34b4d64d8e844850df93389b5b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-10.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 63712,
+      "source_bytes": 2279053,
+      "sha256": "f3f5d2255c3679ded174d1197497f9f32383ff230ae47126b209621294532131",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/heists/heist-11.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 85762,
+      "source_bytes": 3016026,
+      "sha256": "3043e989e84082a59833713c826cefcd1aa402429883efd21d0299e31f354c18",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/market/market-00.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 20984,
+      "source_bytes": 1888392,
+      "sha256": "269d1a19fcfdbf913fc99d081e42a34abd656bc8015dd6520928910eabff82a6",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/market/market-01.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 20696,
+      "source_bytes": 1847887,
+      "sha256": "3aebe105f93f19317fc0fcd86d591c49ad8f4f2f6e40a932649805df884c413a",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/market/market-02.webp",
+      "width": 320,
+      "height": 320,
+      "bytes": 21744,
+      "source_bytes": 1734146,
+      "sha256": "46fe56aed5d74f2d3d916951ac19eb454149d67027d913199484c8f970d0eba0",
+      "source_size": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "path": "artwork/properties/property-00.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57336,
+      "source_bytes": 2692565,
+      "sha256": "3f2275356c5e580e7c8c2466a901f87403dbf38822cc8fb926760d4f190735f5",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-01.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56480,
+      "source_bytes": 2503896,
+      "sha256": "101d95671255d9327e0a1c0adab2c0d1df2885dd0f862cdea0c9ff19c0a0bc8b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-02.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62778,
+      "source_bytes": 2757878,
+      "sha256": "fd9400e0f440c79ab1e2a11b051e3bcfcbd5d38e550c5a846490aa01278d96c0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-03.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 55706,
+      "source_bytes": 2542859,
+      "sha256": "a5eadfc031c441c416089b0f5c3e384a3a907349aed956f0ccb48778c366cfef",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-04.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 77220,
+      "source_bytes": 3171266,
+      "sha256": "15df4b74a7df09ff0b424d693a29914f0bc909757a818de3f58821786e9d4d82",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-05.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 51070,
+      "source_bytes": 2449560,
+      "sha256": "ac9d71621fb0b2d9d450bd454ac7fd86c8676b87b0a5f03ea225319200e41965",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-06.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63698,
+      "source_bytes": 2805146,
+      "sha256": "9c915baa7ec98b9ba8453918d859b0e38dd93047e520a13d7ba3ad40be5b9954",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-07.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 56396,
+      "source_bytes": 2503202,
+      "sha256": "be7a5a32c09c30133b90ec2a905573c077de09aed4848e355339ac1ea933e8f3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-08.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 68728,
+      "source_bytes": 2874628,
+      "sha256": "302b4cd0cefb5427ab67c7048bf0c96d741f39715106ee9a1b849a31c292b5f2",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-09.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59794,
+      "source_bytes": 2944112,
+      "sha256": "0ed3576593306297f3799120212106beed87ff4503c7702e48ce3b60d9b4f108",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-10.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71538,
+      "source_bytes": 3064171,
+      "sha256": "7928f9db7991224ad7b3b94a6a0c3b78ed1b900868506b72e66b1ab39ea4e799",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-11.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 43520,
+      "source_bytes": 2064955,
+      "sha256": "07ff7c103f8bf39c6283e259e5303a4bbb98cc821c825f1c9097aca74a403dab",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-12.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64162,
+      "source_bytes": 2777872,
+      "sha256": "f2df736eeaa1c8719a87662647010c003f15376f51f2cdd575bb2eafef8925b3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-13.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69566,
+      "source_bytes": 3081578,
+      "sha256": "38338e9bf84db536ef2afcdca8680b309b3fd126ccbff199f4df967f4625050b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-14.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73252,
+      "source_bytes": 3118953,
+      "sha256": "eccf029965097bae9e6af4bcdba6124eccc18c6a8c6fef93e6c5006beee8d611",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-15.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 55758,
+      "source_bytes": 2760616,
+      "sha256": "8f2c290b96ab62d0a96ad247a8033385bbf671ad3b8b0d8cadbbeee62654daa0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-16.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63954,
+      "source_bytes": 2683417,
+      "sha256": "4e29c03b08fa1485ab4662b1762070822daabc961df7899c4c6ce1f9c6e33329",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-17.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 53898,
+      "source_bytes": 2474339,
+      "sha256": "e2956290f008b5935cff2ca94395ed5d21e2be0d07915b0be85fd04964aea0da",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-18.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70404,
+      "source_bytes": 3201204,
+      "sha256": "ccaa7aa806d7783674a7ff7196ecca4e86cd555eea642974327be61c56776dda",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-19.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70344,
+      "source_bytes": 2877137,
+      "sha256": "be0375273715b3229133ea8b64963475dc6c8175598e87b439c33b991f108718",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-20.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63716,
+      "source_bytes": 2829390,
+      "sha256": "e21d5d99f0064cd2d706cfed2098422385354de5b12bb37e1163f3c1ed009620",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-21.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72474,
+      "source_bytes": 2987854,
+      "sha256": "5b7c079ab1338a3fd35a6a4029555dbee21fc74dc22a749fbe2d97ba5822dac9",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-22.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 62174,
+      "source_bytes": 2756652,
+      "sha256": "4e2bd9b08a42a81d37669540d9be66e2cf56cd018894e51a6ec7214d4ca87c66",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-23.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 47578,
+      "source_bytes": 2277305,
+      "sha256": "c603ba8f9fb3d7b201e14fa182c91719eb1d2f96970df3e1582d0fd1d9dc7d10",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-24.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59898,
+      "source_bytes": 3004859,
+      "sha256": "c6728db40b7b60b6822b87359e5d133e55f09908572217788bb973124f265ce2",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-25.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65450,
+      "source_bytes": 2832222,
+      "sha256": "55954a6f7f2c10d4ce3eac77ac61064d499d76f721ffdfebb866b30c03b1f7e9",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-26.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59660,
+      "source_bytes": 2741969,
+      "sha256": "ba6e9b68e57dc0681bb9e3ce9947c55b47820ec6a07b448ba4074dbd680a2500",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-27.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64722,
+      "source_bytes": 3049080,
+      "sha256": "dd5f5425ef05f5d5100170fb492a9691b445fb6b3d1de20edfa3f577837a6117",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-28.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76150,
+      "source_bytes": 3269018,
+      "sha256": "856545236498048c93c8d4b23bb1bd528021f12d68c8485819a096dd738eac61",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-29.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59548,
+      "source_bytes": 2756868,
+      "sha256": "2b394eecfa3f34d06e3bf41de0ef6ebb46b24ff18147ae894ceafb4eaae238c4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-30.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 79034,
+      "source_bytes": 3369047,
+      "sha256": "72874fd0917f6f42ca030e6fe0331b6a68ba799bfbf94103cb7cfb4675a36b79",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-31.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 59192,
+      "source_bytes": 2844588,
+      "sha256": "706d86d160ec0c3168e48f241254e7ea5be30b5bde1acac094d86d8c71677419",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-32.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 75412,
+      "source_bytes": 3585594,
+      "sha256": "f03b35584a4964109ff916dd89208e4cdd2c635b778070d23e5c92bddafe107f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-33.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 57050,
+      "source_bytes": 2699495,
+      "sha256": "bab4c676959b1ab06e255dfb44f2b42c87a19c23c8591f11f907d1e0739c585f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-34.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71206,
+      "source_bytes": 3002445,
+      "sha256": "48de03cb324217d891010f812d9ab198a8cefaadcec335e4ace3e10e5b2f89b0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-35.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 69800,
+      "source_bytes": 3322492,
+      "sha256": "dc6a160cbbf7fa9b466a02ef8b60c205cfd5fb26f4cda23c56120d2be162b3ae",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-36.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72102,
+      "source_bytes": 3251619,
+      "sha256": "a2d1d5df7c32b25922ef821ecbf9e61fa9b3a7ad97db3ff20bd14c3c15600a0b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-37.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 58224,
+      "source_bytes": 2565144,
+      "sha256": "6029d967891fa1f2fb8592ffded22a9f0af1742b70dabd3f6a39ee2b4b39561b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-38.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 80428,
+      "source_bytes": 3486994,
+      "sha256": "5c99a90c40b42b9e3b7d20f98a201ec6e31f78f428f700679a7623f9aeadbfe5",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-39.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64026,
+      "source_bytes": 3229567,
+      "sha256": "53cb9cc42dd9b87e252fbaa5087cd71ac4c1652fe8b898857721221c68906c79",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-40.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 63954,
+      "source_bytes": 2669659,
+      "sha256": "deec2588132ce9cd22910661025edd40e5d05b8379577f546fbc81573c8c40b1",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-41.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 64246,
+      "source_bytes": 2871368,
+      "sha256": "2f331ce766a404fb578d5cb1bfd490a13e488cfd4cc85ee8f19d03528b823455",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-42.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 79906,
+      "source_bytes": 3506377,
+      "sha256": "49c163c8930d3e23bfa04f6b729f6a686efc65ed39a58df6cad6bd782932f3b3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-43.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71670,
+      "source_bytes": 3030723,
+      "sha256": "c0c62ce9117ed5d31354409a051f378818f06fbceec98d45a1f1c667bacecde2",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-44.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 66864,
+      "source_bytes": 3180771,
+      "sha256": "ed84ecd7b4c97d22d05ed582b5ae73499992f5870d93d7e269bb6bce9d672654",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-45.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 60448,
+      "source_bytes": 2972304,
+      "sha256": "7afd2f5396ab93ad552a3b2117dc8d387a6398f293a85bb1592a575fd1a2272f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-46.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 73224,
+      "source_bytes": 3260755,
+      "sha256": "3921516d3e3f07fc69b10d323d307e2dcfc0ca7712fb7d7330e44bb7c1b7c99e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-47.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 75358,
+      "source_bytes": 3048248,
+      "sha256": "08ab6fa6fa783e7d789553824de52731716b794b54c0a2fd4014b4ab3c6f7fd3",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-48.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 88310,
+      "source_bytes": 4039400,
+      "sha256": "0c0bd49ff85d62d5b0e1d8125bb7a9e966e398e6c5b61cfbf071765078f041ad",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-49.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70520,
+      "source_bytes": 2937607,
+      "sha256": "b630ba1af4202cf46563e2e59ae9235b7f824a345c49e54f86d529234d82af56",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-50.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 86574,
+      "source_bytes": 3699637,
+      "sha256": "679cce3ce9d97802ae98750739da450d481c4166e269e26b08964be497d01ad9",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-51.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 61854,
+      "source_bytes": 2976292,
+      "sha256": "809d735191e415a62ea9bb73f220e0cb678e089c467d2fb43dcc356ca7a98fa5",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-52.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65190,
+      "source_bytes": 3100614,
+      "sha256": "d6cdf44fce2e724f0cfde4a881618a79af4319e5bd1dd0236d0aad3cde4c722f",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-53.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 67722,
+      "source_bytes": 2826688,
+      "sha256": "d9f3aaba1b31c00390dd9e627a3a7c329bf505416aafcfbabb940eca313bf9b4",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-54.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 72514,
+      "source_bytes": 3237149,
+      "sha256": "2a65526aa3b72802f622d9d10dd39601afae39ff9524efffd8b80b74147d3759",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-55.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 70852,
+      "source_bytes": 2949527,
+      "sha256": "bf48146ce086e3329cc3364920272a4bbb9549a30d7cd2fb6c6f38e43eb326fd",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-56.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 94502,
+      "source_bytes": 4132573,
+      "sha256": "ed36a5858b464ce6787d892c7a20e2dd048abf69dcdec7267dc9ec2c2fd25b7e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-57.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 76416,
+      "source_bytes": 3466515,
+      "sha256": "b60792f3937d798533fa9dc1276c02e9fa6bb2a683d6cb7ea1a60f5b1474f34e",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-58.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 54652,
+      "source_bytes": 2129748,
+      "sha256": "a02fee95fcbeebde825df2f5e5e16d31c0ef922e76bda7599017250b2d02375d",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/properties/property-59.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 71998,
+      "source_bytes": 3251360,
+      "sha256": "70aec3e17c7fd2b6bd440b65d49e8754fcbdd209d4610639413c428df79f0ac8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/ui/campaign-complete.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 99844,
+      "source_bytes": 3255499,
+      "sha256": "c149d20ae0b3d517b6bb69ccfa68cdb36f0e8f3eea20ea9442506caca531afb6",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/ui/empire-overview.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 98826,
+      "source_bytes": 3090776,
+      "sha256": "2564092a6ca255cb2c719f2f8ddd09a0ed629a50a5933d6412fc719a0052a7c0",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/ui/result-failure.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 57756,
+      "source_bytes": 2156242,
+      "sha256": "6d700537d8ab60de9e85b7738c768b51e138e11c538eee6946567900a95808c8",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/ui/result-success.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 63192,
+      "source_bytes": 2081257,
+      "sha256": "9e3579b9ba7f0af74cc5a22fe207be66aae62d5bd14f9411b4ed33689e4e308a",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/vehicles/vehicle-00.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 65876,
+      "source_bytes": 2995423,
+      "sha256": "555e68ecbd64a23ab507fa13e16bbfed63193779a460c044977b31f9494a0c2b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/vehicles/vehicle-01.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 38168,
+      "source_bytes": 1831038,
+      "sha256": "1379fcea342992d00799cb46318844f35a396513c95353aa401aa12896f8521b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/vehicles/vehicle-02.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 40316,
+      "source_bytes": 1832612,
+      "sha256": "8f66c35bc9da406c949cd9238260f20123bce6f97bd71df119a11c71661f5780",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/vehicles/vehicle-03.webp",
+      "width": 640,
+      "height": 360,
+      "bytes": 49734,
+      "source_bytes": 2434948,
+      "sha256": "8545622832a4e06e7263b12e53ae2c874adf6ad1a577e4daa2ffe6d34aa41363",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/weapons/weapon-00.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 45442,
+      "source_bytes": 1726947,
+      "sha256": "812c36d5741183c06731ab87e607eb2da18320d28a6463a51be986288fc298c5",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/weapons/weapon-01.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 29238,
+      "source_bytes": 1284272,
+      "sha256": "4a75fc308e82a83f47067be39634a149a12540439b8805a989f8894e1d684e5b",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/weapons/weapon-02.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 40504,
+      "source_bytes": 1706898,
+      "sha256": "d7225c15c87a4018808d474d058feb7d5683307c009863e8c9c8d50accd51036",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/weapons/weapon-03.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 30520,
+      "source_bytes": 1302805,
+      "sha256": "92e69bb4ecace4bd929f54de00940de9f3c0a23ebe37b05d5f626022ccd7f9ae",
+      "source_size": [
+        2048,
+        1152
+      ]
+    },
+    {
+      "path": "artwork/weapons/weapon-04.webp",
+      "width": 768,
+      "height": 432,
+      "bytes": 25010,
+      "source_bytes": 1013509,
+      "sha256": "5dfcfb6554eb9270bb23a06c0dacd40b4b182a3b576e5e63d10db52453471523",
+      "source_size": [
+        2048,
+        1152
+      ]
+    }
+  ]
+}
