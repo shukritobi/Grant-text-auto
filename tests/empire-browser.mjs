@@ -139,7 +139,7 @@ for(const width of [390,1280]){
   await nav.getByRole('button',{name:'JOBS & SKILLS',exact:true}).click();
   let before=await snap(page);await clickText(page,'#empireContent','Switch character');assert.notEqual((await snap(page)).who,before.who);
   await page.evaluate(()=>{s.hour=1;s.empire.shiftAt=0;s.empire.shiftDay=0;s.empire.shiftHistory=[];s.empire.trainDay=0;s.empire.trainCount=0;render()});
-  before=await snap(page);await clickText(page,'#empireContent','Work a shift');let after=await snap(page);assert.equal(after.cash,before.cash+350);
+  before=await snap(page);await clickText(page,'#empireContent','Work a shift');assert.equal((await snap(page)).cash,before.cash,'Work must be blocked at low health');await page.evaluate(()=>{s.health=100;render()});before=await snap(page);await clickText(page,'#empireContent','Work a shift');let after=await snap(page);assert.equal(after.cash,before.cash+350);
   for(let i=0;i<10;i++)await clickText(page,'#empireContent','Work a shift');assert.equal((await snap(page)).cash,after.cash);
   await page.evaluate(()=>{s.day++;s.hour=1;render()});await clickText(page,'#empireContent','Work a shift');assert.equal((await snap(page)).cash,after.cash,'Real-time cooldown bypassed');
   await clickText(page,'#empireContent','Practice stealth');await clickText(page,'#empireContent','Practice stealth');let trained=await snap(page);await clickText(page,'#empireContent','Practice stealth');assert.equal((await snap(page)).skills.stealth,trained.skills.stealth);assert.equal(trained.empire.trainCount,2);
