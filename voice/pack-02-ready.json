@@ -1,0 +1,126 @@
+{
+  "version": 2,
+  "count": 30,
+  "clips": [
+    {
+      "file": "voice/m02-john-01.mp3",
+      "duration": 3.785
+    },
+    {
+      "file": "voice/m02-eve-01.mp3",
+      "duration": 2.666
+    },
+    {
+      "file": "voice/m03-eve-01.mp3",
+      "duration": 3.335
+    },
+    {
+      "file": "voice/m03-john-01.mp3",
+      "duration": 2.322
+    },
+    {
+      "file": "voice/m04-john-01.mp3",
+      "duration": 1.842
+    },
+    {
+      "file": "voice/m04-eve-01.mp3",
+      "duration": 2.535
+    },
+    {
+      "file": "voice/m05-eve-01.mp3",
+      "duration": 3.215
+    },
+    {
+      "file": "voice/m05-john-01.mp3",
+      "duration": 1.762
+    },
+    {
+      "file": "voice/m06-john-01.mp3",
+      "duration": 2.282
+    },
+    {
+      "file": "voice/m06-eve-01.mp3",
+      "duration": 2.855
+    },
+    {
+      "file": "voice/m07-eve-01.mp3",
+      "duration": 2.855
+    },
+    {
+      "file": "voice/m07-john-01.mp3",
+      "duration": 2.935
+    },
+    {
+      "file": "voice/m09-john-01.mp3",
+      "duration": 2.392
+    },
+    {
+      "file": "voice/m09-eve-01.mp3",
+      "duration": 3.175
+    },
+    {
+      "file": "voice/m10-eve-01.mp3",
+      "duration": 2.815
+    },
+    {
+      "file": "voice/m10-john-01.mp3",
+      "duration": 2.642
+    },
+    {
+      "file": "voice/m11-john-01.mp3",
+      "duration": 3.082
+    },
+    {
+      "file": "voice/m11-eve-01.mp3",
+      "duration": 2.215
+    },
+    {
+      "file": "voice/m13-john-01.mp3",
+      "duration": 2.242
+    },
+    {
+      "file": "voice/m13-eve-01.mp3",
+      "duration": 3.175
+    },
+    {
+      "file": "voice/m15-eve-01.mp3",
+      "duration": 2.483
+    },
+    {
+      "file": "voice/m15-john-01.mp3",
+      "duration": 2.562
+    },
+    {
+      "file": "voice/m16-john-01.mp3",
+      "duration": 2.242
+    },
+    {
+      "file": "voice/m16-eve-01.mp3",
+      "duration": 3.842
+    },
+    {
+      "file": "voice/m18-john-01.mp3",
+      "duration": 2.402
+    },
+    {
+      "file": "voice/m18-eve-01.mp3",
+      "duration": 2.535
+    },
+    {
+      "file": "voice/m19-eve-01.mp3",
+      "duration": 3.255
+    },
+    {
+      "file": "voice/m19-john-01.mp3",
+      "duration": 3.175
+    },
+    {
+      "file": "voice/m20-john-01.mp3",
+      "duration": 2.43
+    },
+    {
+      "file": "voice/m20-eve-01.mp3",
+      "duration": 3.123
+    }
+  ]
+}
