@@ -4,7 +4,7 @@ function installDialogue(){
  const prefKey="gtxta-dialogue-prefs-v1";
  let prefs={on:true,volume:90};try{const p=JSON.parse(localStorage.getItem(prefKey)||"null");if(p){prefs.on=p.on!==false;prefs.volume=Number.isFinite(p.volume)?Math.max(0,Math.min(100,p.volume)):90}}catch(e){}
  const writePrefs=()=>{try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch(e){}};
- let library=new Map(),durations=new Map(),ready=false,attempted=false,current=null,owner=s,timer=0,delay=0,seq=0,userGesture=false,needsTap=false,pausedByUser=false,lastProgress=0,lastPosition=0,deadline=0,watchdog=0;
+ let library=new Map(),durations=new Map(),ready=false,attempted=false,current=null,owner=s,timer=0,delay=0,seq=0,userGesture=false,needsTap=false,pausedByUser=false,lastProgress=0,lastPosition=0,watchdog=0;
  const audioElement=new Audio();audioElement.preload="auto";audioElement.setAttribute("playsinline","");
  let speechGain=null,speechContext=null;
  const panel=el("section","dialogue-panel"),top=el("div","dialogue-top"),speaker=el("strong","dialogue-speaker"),progress=el("span","dialogue-progress"),subtitle=el("div","dialogue-text"),buttons=el("div","dialogue-actions"),playBtn=el("button","small","PLAY"),replayBtn=el("button","small","REPLAY"),skipBtn=el("button","small","SKIP");
@@ -40,7 +40,7 @@ function installDialogue(){
   status.textContent=ready?"JOHN / ASH · EVE / CALI":attempted?"Voice files not installed":"Checking voice files...";
  }
  function blocked(){return !!globalThis.GTXCinematicActive||!$("intro").hidden||$("gameMenu").open||$("cityDialog").open||!!s.pending||(s.ended&&!s.empire?.active)||!!document.querySelector("dialog.heist-dialog[open],dialog.gang-report[open]")}
- function stopAudio(){seq++;clearTimeout(timer);clearInterval(watchdog);timer=0;audioElement.onended=null;audioElement.onerror=null;audioElement.onplaying=null;audioElement.onwaiting=null;audioElement.ontimeupdate=null;audioElement.pause();duck(false)}
+ document.addEventListener("visibilitychange",()=>{lastProgress=performance.now()});function stopAudio(){seq++;clearTimeout(timer);clearInterval(watchdog);timer=0;audioElement.onended=null;audioElement.onerror=null;audioElement.onplaying=null;audioElement.onwaiting=null;audioElement.ontimeupdate=null;audioElement.pause();duck(false)}
  function dismiss(heard=false){
   stopAudio();if(current&&owner===s){ensure();if(heard&&!s.dialogueSeen.includes(current.id))s.dialogueSeen.push(current.id);if(heard){s.dialogueResume=null;s.dialogueLastAction=s.actionCount||0;s.dialogueEvents=s.dialogueEvents.filter(x=>x!==current.id)}else if(!current.replay)s.dialogueResume={id:current.id,line:current.line};save()}
   current=null;needsTap=false;panel.hidden=true;refreshSettings();

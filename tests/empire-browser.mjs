@@ -124,10 +124,39 @@ for(const width of [390,1280]){
   await page.getByRole('dialog',{name:'Heist result'}).getByRole('heading',{name:'SCORE COMPROMISED'}).waitFor();await page.getByRole('dialog',{name:'Heist result'}).getByRole('button',{name:/Continue/}).click();const lost=await snap(page);assert.equal(lost.empire.losses,before.empire.losses+1);assert.equal(lost.health,1);
   assert(lost.cash<before.cash);assert.equal(lost.empire.influence,before.empire.influence-1);
  });
+ await check(width+'px: restored city, character, work, training, investments, fleet and gang',async()=>{
+  const nav=page.locator('.empire-extra-nav');await nav.getByRole('button',{name:'CITY',exact:true}).click();
+  assert.equal(await page.locator('#empireContent img[src*="/districts/"]').count(),6);
+  await page.evaluate(()=>{s.empire.nextEncounter=0;s.seed=1;render()});
+  await clickText(page,'#empireContent','Travel to Old Town');
+  assert.equal((await snap(page)).loc,2);
+  if(await page.locator('#eventModal').isVisible()){await page.locator('#eventModal .choice').last().click();await page.locator('#eventModal .choice').last().click()}
+  await page.evaluate(()=>{s.empire.nextEncounter=0;render()});
+  await clickText(page,'#empireContent','Explore the district');
+  await page.locator('#eventModal.city-event').waitFor({state:'visible'});
+  await page.locator('#eventModal .choice').last().click();await page.locator('#eventModal .choice').last().click();
+  assert((await snap(page)).empire.active);
+  await nav.getByRole('button',{name:'JOBS & SKILLS',exact:true}).click();
+  let before=await snap(page);await clickText(page,'#empireContent','Switch character');assert.notEqual((await snap(page)).who,before.who);
+  await page.evaluate(()=>{s.hour=1;s.empire.shiftAt=0;s.empire.shiftDay=0;s.empire.shiftHistory=[];s.empire.trainDay=0;s.empire.trainCount=0;render()});
+  before=await snap(page);await clickText(page,'#empireContent','Work a shift');let after=await snap(page);assert.equal(after.cash,before.cash+350);
+  for(let i=0;i<10;i++)await clickText(page,'#empireContent','Work a shift');assert.equal((await snap(page)).cash,after.cash);
+  await page.evaluate(()=>{s.day++;s.hour=1;render()});await clickText(page,'#empireContent','Work a shift');assert.equal((await snap(page)).cash,after.cash,'Real-time cooldown bypassed');
+  await clickText(page,'#empireContent','Practice stealth');await clickText(page,'#empireContent','Practice stealth');let trained=await snap(page);await clickText(page,'#empireContent','Practice stealth');assert.equal((await snap(page)).skills.stealth,trained.skills.stealth);assert.equal(trained.empire.trainCount,2);
+  await nav.getByRole('button',{name:'INVESTMENTS',exact:true}).click();await clickText(page,'#empireContent','Invest $1,200');await page.locator('#eventModal').waitFor({state:'visible'});await page.locator('#eventModal .choice').last().click();assert((await snap(page)).holdings.some(x=>x.id==='garageCo'));
+  await nav.getByRole('button',{name:'GARAGE',exact:true}).click();assert.equal(await page.locator('#empireContent img[src*="/vehicles/"]').count(),4);
+  await page.evaluate(()=>{s.empire.influence=100;render()});
+  await page.locator('#empireContent .empire-card').filter({has:page.getByRole('heading',{name:'Tank',exact:true})}).last().getByRole('button',{name:/Purchase vehicle/}).click();assert((await snap(page)).empire.fleet.includes(6));assert.equal((await snap(page)).empire.vehicle,6);
+  await nav.getByRole('button',{name:'GANG',exact:true}).click();await page.getByRole('textbox',{name:'Gang name'}).fill('Harbor Crew');await clickText(page,'#empireContent','Found gang');assert.equal((await snap(page)).empire.gang.name,'Harbor Crew');
+  await clickText(page,'#empireContent','Recruit member');assert.equal((await snap(page)).empire.gang.members.length,1);
+  await page.evaluate(()=>{s.empire.gang.lastAttack=0;s.empire.gang.report=null;for(let i=0;i<100&&!s.empire.gang.report;i++)time(24);render()});
+  await page.getByRole('dialog',{name:'Rival gang attack'}).waitFor({state:'visible'});let attacked=await snap(page);assert(attacked.empire.gang.report.loss>0);assert(attacked.empire.gang.report.damage>=0);await page.getByRole('dialog',{name:'Rival gang attack'}).getByRole('button',{name:/Continue/}).click();
+  assert.equal((await snap(page)).empire.gang.report,null);
+ });
  await check(width+'px: save and reload preserves empire',async()=>{
   const before=await snap(page);await page.reload({waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>typeof globalThis.GTXMarketPrice==='function');
-  const after=await snap(page);assert.deepEqual(after.empire.owned,before.empire.owned);assert.equal(after.cash,before.cash);assert.equal(after.empire.wins,before.empire.wins);assert.equal(after.ended.title,before.ended.title);
+  const after=await snap(page);assert.deepEqual(after.empire.owned,before.empire.owned);assert.equal(after.cash,before.cash);assert.equal(after.empire.wins,before.empire.wins);assert.equal(after.ended.title,before.ended.title);assert.deepEqual(after.empire.fleet,before.empire.fleet);assert.deepEqual(after.empire.gang,before.empire.gang);assert.equal(after.who,before.who);
   assert.equal(errors.length,0,errors.join('; '));
  });
  await context.close();

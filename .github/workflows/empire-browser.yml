@@ -10,6 +10,10 @@ on:
       - 'endgame.css'
       - 'expansion.js'
       - 'artwork-loader.js'
+      - 'dialogue.js'
+      - 'cinematics.js'
+      - 'radio.js'
+      - 'sfx.js'
       - 'artwork/**'
       - '.github/workflows/empire-browser.yml'
 permissions:

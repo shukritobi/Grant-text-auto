@@ -86,7 +86,7 @@ const GTA_RADIO=(()=>{
  return {render,RATE};
 })();
 function installRadio(){
- const KEY="gta-radio-settings-v1";let prefs={on:true,volume:30,track:0,repeat:"all",shuffle:false,offset:0};
+ const KEY="gta-radio-settings-v1";let prefs={on:true,volume:30,track:Math.floor(Math.random()*GTA_TRACKS.length),repeat:"all",shuffle:false,offset:0};
  try{const p=JSON.parse(localStorage.getItem(KEY)||"null");if(p){prefs.on=p.on!==false;prefs.volume=Number.isFinite(p.volume)?Math.max(0,Math.min(100,p.volume)):30;prefs.track=Number.isInteger(p.track)&&p.track>=0&&p.track<GTA_TRACKS.length?p.track:0;prefs.repeat=p.repeat==="one"?"one":"all";prefs.shuffle=!!p.shuffle;prefs.offset=Number.isFinite(p.offset)?Math.max(0,Math.min(179.9,p.offset)):0}}catch(e){}
  let source=null,bus=null,duck=null,offset=prefs.offset,started=0,active=false,failed=false,building=false,duckUntil=0;
  const cache=new Map(),jobs=new Map();let worker=null,seq=0,token=0;
@@ -97,7 +97,7 @@ function installRadio(){
  for(const t of GTA_TRACKS){const o=el("option","",String(t.id+1).padStart(2,"0")+" / "+t.title);o.value=t.id;select.append(o)}
  controls.append(toggle,prev,next,repeat,shuffle,slider,select,label);$("sound").parentNode.append(controls);
  function refresh(){const tr=GTA_TRACKS[prefs.track];toggle.textContent=failed?"RETRY":building?"TUNING...":!prefs.on?"MUSIC OFF":active?"MUSIC ON":"MUSIC ▶";toggle.setAttribute("aria-pressed",String(prefs.on));repeat.textContent=prefs.repeat==="one"?"REPEAT 1":"REPEAT ALL";shuffle.textContent=prefs.shuffle?"SHUFFLE ON":"SHUFFLE";shuffle.setAttribute("aria-pressed",String(prefs.shuffle));slider.value=prefs.volume;select.value=String(prefs.track);label.textContent=failed?"TAP TO RETRY":tr.genre.toUpperCase()+" / "+Math.round(tr.bpm)+" BPM / 3:00";}
- function gain(){if(bus&&ctx)bus.gain.setTargetAtTime((globalThis.GTXMasterMuted?0:Math.pow(prefs.volume/100,1.3)*.8*(globalThis.GTXDialogueActive ? .20 : 1)),ctx.currentTime,.12)}
+ function gain(){if(bus&&ctx)bus.gain.setTargetAtTime((globalThis.GTXMasterMuted?0:Math.pow(prefs.volume/100,1.3)*.8*(globalThis.GTXDialogueActive?.20:globalThis.GTXCinematicActive?.35:1)),ctx.currentTime,.12)}
  globalThis.GTXSetDialogueDucking=()=>gain();globalThis.GTXRadioState=()=>({track:prefs.track,offset:source&&ctx?(offset+Math.max(0,ctx.currentTime-started))%(source.buffer?.duration||180):offset,on:prefs.on,active,building});
  function stop(keep=true){token++;building=false;if(source&&ctx){const old=source;if(keep)offset=(offset+Math.max(0,ctx.currentTime-started))%(old.buffer?.duration||1);source=null;old.onended=null;try{old.stop()}catch(e){}try{old.disconnect()}catch(e){}}active=false;if(!keep)offset=0;persist();refresh()}
  function generate(index){

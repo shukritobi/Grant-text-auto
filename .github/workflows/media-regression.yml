@@ -1,0 +1,38 @@
+name: GTXTA media integrity and playback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/media-browser.mjs'
+      - 'tests/media-integrity.py'
+      - '.github/workflows/media-regression.yml'
+      - 'cinematics.js'
+      - 'dialogue.js'
+      - 'radio.js'
+      - 'sfx.js'
+      - 'voice/**'
+      - 'scenes/clips/**'
+permissions:
+  contents: read
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Decode every registered video and voice clip
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          python3 tests/media-integrity.py
+      - name: Install browser test dependencies
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Test actual playback and refresh behavior
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/gtxta-media-http.log 2>&1 &
+          node tests/media-browser.mjs

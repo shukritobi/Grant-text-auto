@@ -3,16 +3,16 @@
 function installCinematics(){
  const scene=$("scene"),video=$("cinematicVideo"),controls=$("cinematicControls"),label=$("cinematicLabel"),skip=$("cinematicSkip");
  let failedClips=new Set();
- let clips=new Map(),active=null,timer=0,serial=0,owner=s,ready=false,gesture=false,scheduled=0,lastPosition=0,lastProgress=0;
+ let clips=new Map(),active=null,timer=0,serial=0,owner=s,ready=false,gesture=false,scheduled=0,lastPosition=0,lastProgress=0,menuPaused=false;
  function validFile(p){return typeof p==="string"&&/^scenes\/clips\/[a-zA-Z0-9_-]+\.mp4$/.test(p)}
- function cleanup(){clearInterval(timer);serial++;video.onended=null;video.onerror=null;video.onplaying=null;video.pause();video.removeAttribute("src");video.load();video.hidden=true;controls.hidden=true;scene.classList.remove("cinematic-playing");globalThis.GTXCinematicActive=false}
+ function cleanup(){clearInterval(timer);serial++;video.onended=null;video.onerror=null;video.onplaying=null;video.pause();video.removeAttribute("src");video.load();video.hidden=true;controls.hidden=true;scene.classList.remove("cinematic-playing");globalThis.GTXCinematicActive=false;menuPaused=false;globalThis.GTXSetDialogueDucking?.(false)}
  function finish(seen=true){if(!active)return;const previous=active;active=null;cleanup();if(!seen)failedClips.add(previous.id);if(owner===s){if(!seen){if(previous.pending&&previous.pending===s.pending)previous.pending.cinematicSeen=true;save();render();return;}if(previous.pending&&previous.pending===s.pending){previous.pending.cinematicSeen=true;save();render()}else if(previous.intro){if(!Array.isArray(s.cinematicIntros))s.cinematicIntros=[];if(!s.cinematicIntros.includes(previous.id))s.cinematicIntros.push(previous.id);save();render()}}}
  function play(p,entry,intro=false){
-  globalThis.GTXStopDialogue?.();owner=s;active={pending:intro?null:p,id:p.cinematic,intro};globalThis.GTXCinematicActive=true;const mine=++serial;
+  globalThis.GTXStopDialogue?.();owner=s;active={pending:intro?null:p,id:p.cinematic,intro};globalThis.GTXCinematicActive=true;globalThis.GTXSetDialogueDucking?.(false);const mine=++serial;
   video.muted=true;video.playsInline=true;video.loop=false;video.hidden=false;controls.hidden=false;scene.classList.add("cinematic-playing");label.textContent="CINEMATIC / "+p.cinematic;
   video.onended=()=>{if(mine===serial)finish()};video.onerror=()=>{if(mine===serial)finish(false)};
   video.onplaying=()=>{if(mine!==serial)return;lastProgress=performance.now();lastPosition=video.currentTime};
-  lastPosition=0;lastProgress=performance.now();timer=setInterval(()=>{if(mine!==serial||document.hidden)return;if(video.currentTime>lastPosition+.03){lastPosition=video.currentTime;lastProgress=performance.now()}else if(performance.now()-lastProgress>15000)finish(false)},500);video.src=entry.file;scene.scrollIntoView?.({block:"nearest",behavior:"instant"});
+  lastPosition=0;lastProgress=performance.now();timer=setInterval(()=>{if(mine!==serial||document.hidden||menuPaused)return;if(video.currentTime>lastPosition+.03){lastPosition=video.currentTime;lastProgress=performance.now()}else if(performance.now()-lastProgress>15000)finish(false)},500);video.src=entry.file;scene.scrollIntoView?.({block:"nearest",behavior:"instant"});
   video.play().catch(()=>{if(mine===serial)finish(false)});
  }
  globalThis.GTXPlayResultClip=p=>{
@@ -35,7 +35,7 @@ function installCinematics(){
  const oldChoose=choose;choose=i=>{if(!active)oldChoose(i)};
  const oldTravel=travel;travel=i=>{if(!active)oldTravel(i)};
  $("cityOpen").addEventListener("click",()=>{if(active)finish()});
- $("menuOpen").addEventListener("click",()=>{if(active?.intro)finish()});
+ $("menuOpen").addEventListener("click",()=>{if(active){menuPaused=true;video.pause()}});$("gameMenu").addEventListener("close",()=>{if(active&&menuPaused){menuPaused=false;lastProgress=performance.now();const mine=serial;video.play().catch(()=>{if(mine===serial)finish(false)})}});document.addEventListener("visibilitychange",()=>{lastProgress=performance.now()});
  const oldStart=$("start").onclick,oldSilent=$("silent").onclick;
  $("start").onclick=()=>{gesture=true;oldStart?.();checkIntro()};
  $("silent").onclick=()=>{gesture=true;oldSilent?.();checkIntro()};
