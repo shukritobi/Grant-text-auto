@@ -15,7 +15,7 @@ function installDialogue(){
  settings.append(toggle,volume,past,replayPast,status);$("sound").parentNode.append(settings);
  function ensure(){
   if(!Array.isArray(s.dialogueSeen))s.dialogueSeen=[];
-  s.dialogueSeen=s.dialogueSeen.filter(x=>typeof x==="string"&&/^([CB]\d{2})$/.test(x)).slice(0,25);
+  s.dialogueSeen=s.dialogueSeen.filter(x=>typeof x==="string"&&/^([CB]\d{2})$/.test(x)).slice(0,40);
   if(!Array.isArray(s.dialogueEvents))s.dialogueEvents=[];
   s.dialogueEvents=s.dialogueEvents.filter(x=>typeof x==="string"&&/^B\d{2}$/.test(x)).slice(-20);
   if(!Number.isFinite(s.dialogueLastAction))s.dialogueLastAction=-3;
@@ -125,7 +125,18 @@ function installDialogue(){
    for(const c of pack.clips){if(/^voice\/[cb]\d{2}-(john|eve)-\d{2}\.mp3$/.test(c.file)&&Number.isFinite(c.duration)&&c.duration>0)durations.set(c.file,c.duration)}
    let count=0;for(const scene of manifest.scenes){if(!/^([CB]\d{2})$/.test(scene.id)||!Array.isArray(scene.lines)||!scene.lines.length||!scene.lines.every(l=>durations.has(l.audioFile)&&["John","Eve"].includes(l.speaker)&&typeof l.subtitle==="string"))throw Error("Missing or invalid clip");library.set(scene.id,scene);count+=scene.lines.length}
    if(count!==85||durations.size!==85)throw Error("Incomplete pack");
-   ready=true;
+   // Optional mission pack; Pack 01 remains usable if the new recordings are not yet uploaded.
+  try{
+   const [m2,r2]=await Promise.all([fetch("voice/dialogue-pack-02.json",{cache:"no-cache"}),fetch("voice/pack-02-ready.json",{cache:"no-cache"})]);
+   if(m2.ok&&r2.ok){const p=await m2.json(),r=await r2.json(),d=new Map();
+    if(r.count!==30||!Array.isArray(r.clips)||!Array.isArray(p.scenes)||p.scenes.length!==15)throw Error("Incomplete mission pack");
+    for(const c of r.clips){if(/^voice\/m\d{2}-(john|eve)-01\.mp3$/.test(c.file)&&Number.isFinite(c.duration)&&c.duration>0)d.set(c.file,c.duration)}
+    if(d.size!==30||!p.scenes.every(x=>/^C(?:0[6-9]|1\d|20)$/.test(x.id)&&!library.has(x.id)&&Number.isInteger(x.trigger?.beforeMission)&&x.trigger.beforeMission>=1&&x.trigger.beforeMission<=20&&x.lines.length===2&&x.lines.every(l=>d.has(l.audioFile)&&["John","Eve"].includes(l.speaker)&&typeof l.subtitle==="string")))throw Error("Invalid mission voice pack");
+    const covered=new Set([...library.values(),...p.scenes].map(x=>x.trigger?.beforeMission).filter(Number.isInteger));if(covered.size!==20)throw Error("Missing mission");
+    for(const [k,v] of d)durations.set(k,v);for(const scene of p.scenes)library.set(scene.id,scene);
+   }
+  }catch(e){console.warn("Optional mission audio unavailable",e)}
+  ready=true;
   }catch(e){ready=false;library.clear();durations.clear()}finally{attempted=true;refreshSettings();schedule()}
  }
  refreshSettings();loadPack();

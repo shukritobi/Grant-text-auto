@@ -1,0 +1,32 @@
+name: Import GTXTA mission voice pack
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'GTXTA-Pack02-John.mp3'
+      - 'GTXTA-Pack02-Eve.mp3'
+permissions:
+  contents: write
+concurrency:
+  group: voice-pack-02
+  cancel-in-progress: true
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+      - name: Import and verify 30 mission lines
+        run: python3 scripts/import_mission_voice.py
+      - name: Publish verified clips for review
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No audio changes"; exit 0; fi
+          git commit -m "Integrate verified GTXTA Voice Pack 02"
+          git push origin HEAD:refs/heads/voice-pack02-ready-${GITHUB_SHA:0:12}

@@ -1,0 +1,383 @@
+{
+  "version": 2,
+  "status": "source recordings generated; split and verify before activation",
+  "model": "eleven_v4",
+  "voices": {
+    "John": "Ash - Calm, Soothing, Magnetic Narrative Male Voice",
+    "Eve": "Cali - Confident tone"
+  },
+  "sources": {
+    "John": {
+      "filename": "GTXTA-Pack02-John.mp3",
+      "duration": 51.36,
+      "generationId": "f3wyNLTWsGxNr5rMIErF"
+    },
+    "Eve": {
+      "filename": "GTXTA-Pack02-Eve.mp3",
+      "duration": 65.04,
+      "generationId": "52M2t8PbpvlN1u79WsQu"
+    }
+  },
+  "scenes": [
+    {
+      "id": "C06",
+      "title": "A Place to Sleep",
+      "trigger": {
+        "beforeMission": 2,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "A bed and a locked door. That's all I'm asking for.",
+          "start": 0,
+          "end": 3.785,
+          "audioFile": "voice/m02-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Then let's make sure we can afford to keep it.",
+          "start": 0,
+          "end": 2.665,
+          "audioFile": "voice/m02-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "The Glass Arcade",
+      "trigger": {
+        "beforeMission": 3,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "We came for a score, not a goddamn funeral.",
+          "start": 4.93,
+          "end": 8.265,
+          "audioFile": "voice/m03-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "I know. We both walk out of here.",
+          "start": 4.77,
+          "end": 7.092,
+          "audioFile": "voice/m03-john-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "The Wrong Address",
+      "trigger": {
+        "beforeMission": 4,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Who the fuck put us on the map?",
+          "start": 8.13,
+          "end": 9.972,
+          "audioFile": "voice/m04-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Someone knows more about us than they should.",
+          "start": 9.89,
+          "end": 12.425,
+          "audioFile": "voice/m04-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "Cargo Moon",
+      "trigger": {
+        "beforeMission": 5,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "Everybody wants a piece. Nobody gets to own us.",
+          "start": 14.17,
+          "end": 17.385,
+          "audioFile": "voice/m05-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Then we decide who we're dealing with.",
+          "start": 11.09,
+          "end": 12.852,
+          "audioFile": "voice/m05-john-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "The Red Market",
+      "trigger": {
+        "beforeMission": 6,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "We gonna own something, or just keep running?",
+          "start": 13.77,
+          "end": 16.052,
+          "audioFile": "voice/m06-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Something of our own would be a nice fucking change.",
+          "start": 18.85,
+          "end": 21.705,
+          "audioFile": "voice/m06-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Velvet After Dark",
+      "trigger": {
+        "beforeMission": 7,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "This music sucks. The money doesn't.",
+          "start": 23.09,
+          "end": 25.945,
+          "audioFile": "voice/m07-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Everybody in this place is pretending to be somebody.",
+          "start": 17.09,
+          "end": 20.025,
+          "audioFile": "voice/m07-john-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Meridian Reserve",
+      "trigger": {
+        "beforeMission": 9,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "One good score. We could be ghosts.",
+          "start": 21.05,
+          "end": 23.442,
+          "audioFile": "voice/m09-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "You said that last time. What makes this one different?",
+          "start": 27.25,
+          "end": 30.425,
+          "audioFile": "voice/m09-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Someone Is Listening",
+      "trigger": {
+        "beforeMission": 10,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "Either we use this shit, or it uses us.",
+          "start": 31.85,
+          "end": 34.665,
+          "audioFile": "voice/m10-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "I don't trust a promise just because it comes with a badge.",
+          "start": 24.29,
+          "end": 26.932,
+          "audioFile": "voice/m10-john-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Desert Signal",
+      "trigger": {
+        "beforeMission": 11,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Funny how small the city looks when you're miles from its bullshit.",
+          "start": 28.09,
+          "end": 31.172,
+          "audioFile": "voice/m11-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Don't let the quiet fool you, John.",
+          "start": 36.05,
+          "end": 38.265,
+          "audioFile": "voice/m11-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "Iron Crown",
+      "trigger": {
+        "beforeMission": 13,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "These suits been robbing people longer than us.",
+          "start": 32.13,
+          "end": 34.372,
+          "audioFile": "voice/m13-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "And somehow they're the ones wearing the expensive ties.",
+          "start": 39.49,
+          "end": 42.665,
+          "audioFile": "voice/m13-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "Skyline Exchange",
+      "trigger": {
+        "beforeMission": 15,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "I'm not going home broke after all this shit.",
+          "start": 44.023,
+          "end": 46.505,
+          "audioFile": "voice/m15-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Look at these people. They think we're invisible.",
+          "start": 35.41,
+          "end": 37.972,
+          "audioFile": "voice/m15-john-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "title": "The Flood Warning",
+      "trigger": {
+        "beforeMission": 16,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "Everybody wants a ride when the sky falls.",
+          "start": 39.01,
+          "end": 41.252,
+          "audioFile": "voice/m16-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "He's desperate. We still get to decide what kind of people we are.",
+          "start": 47.81,
+          "end": 51.652,
+          "audioFile": "voice/m16-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "The Last Vault",
+      "trigger": {
+        "beforeMission": 18,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "One more job. Then I'm done with this shit.",
+          "start": 42.37,
+          "end": 44.772,
+          "audioFile": "voice/m18-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Make sure those words mean something this time.",
+          "start": 53.17,
+          "end": 55.705,
+          "audioFile": "voice/m18-eve-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "title": "The Price of Truth",
+      "trigger": {
+        "beforeMission": 19,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "Eve",
+          "subtitle": "Look at this asshole. Thinks everybody's got a price.",
+          "start": 57.037,
+          "end": 60.292,
+          "audioFile": "voice/m19-eve-01.mp3"
+        },
+        {
+          "speaker": "John",
+          "subtitle": "Maybe he's the one who should be worried about the bill.",
+          "start": 45.73,
+          "end": 48.905,
+          "audioFile": "voice/m19-john-01.mp3"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "title": "Before the Sun Comes Up",
+      "trigger": {
+        "beforeMission": 20,
+        "once": true
+      },
+      "lines": [
+        {
+          "speaker": "John",
+          "subtitle": "This is it. We pick our own damn ending.",
+          "start": 48.93,
+          "end": 51.36,
+          "audioFile": "voice/m20-john-01.mp3"
+        },
+        {
+          "speaker": "Eve",
+          "subtitle": "Whatever happens next, no more running in circles.",
+          "start": 61.917,
+          "end": 65.04,
+          "audioFile": "voice/m20-eve-01.mp3"
+        }
+      ]
+    }
+  ]
+}
