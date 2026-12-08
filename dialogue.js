@@ -23,10 +23,11 @@ function installDialogue(){
  }
  function duck(active){globalThis.GTXDialogueActive=active;try{globalThis.GTXSetDialogueDucking?.(active)}catch(e){}}
  function gain(){
-  const v=prefs.volume/100;
+  const v=globalThis.GTXMasterMuted?0:prefs.volume/100;
   if(speechGain&&speechContext){speechGain.gain.setTargetAtTime(v,speechContext.currentTime,.03);audioElement.volume=1}
   else audioElement.volume=v;
  }
+ globalThis.GTXRefreshDialogueGain=gain;
  function setupAudio(){
   try{if(!speechGain){audio();if(ctx&&typeof ctx.createMediaElementSource==="function"){const src=ctx.createMediaElementSource(audioElement);speechGain=ctx.createGain();speechContext=ctx;src.connect(speechGain);speechGain.connect(ctx.destination)}}if(speechContext?.state==="suspended")speechContext.resume().catch(()=>{});}catch(e){}
   gain();
