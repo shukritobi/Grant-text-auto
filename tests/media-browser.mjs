@@ -26,10 +26,10 @@ try{
  await page.waitForFunction(()=>window.__voiceAudio?.src.includes('m02-eve-01.mp3')&&window.__voiceAudio.currentTime>.2,{},{timeout:15000});
  console.log('PASS Pack 02 John-to-Eve automatic line transition');
  await voice.getByRole('button',{name:'SKIP',exact:true}).click();
- await page.route('**/scenes/clips/m03-intro.mp4',route=>route.abort());
+ await page.route('**/scenes/clips/m03-intro.mp4',route=>route.abort());await page.route('**/voice/m03-eve-01.mp3',route=>route.abort());
  await page.evaluate(()=>{s.idx=2;s.loc=missions[2][1];s.pending=null;render()});
  await page.waitForTimeout(1300);assert(!(await page.locator('#cinematicVideo').isVisible()));assert(await page.locator('#story .choice').first().isVisible());
- console.log('PASS failed MP4 does not lock the story');
+ console.log('PASS failed MP4 does not lock the story');await page.waitForFunction(()=>window.__voiceAudio?.src.includes('m03-john-01.mp3')&&window.__voiceAudio.currentTime>.2,{},{timeout:18000});console.log('PASS failed voice clip falls back to subtitle and advances to next spoken line');await voice.getByRole('button',{name:'SKIP',exact:true}).click();
  await page.locator('#menuOpen').click();await page.getByRole('combobox',{name:'Choose radio track'}).selectOption('9');await page.getByRole('button',{name:'Toggle music'}).click();
  await page.waitForFunction(()=>globalThis.GTXRadioState().active&&globalThis.GTXRadioState().offset>.5,{},{timeout:45000});
  await page.evaluate(()=>window.dispatchEvent(new Event('pagehide')));let saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('gta-radio-settings-v1')));assert.equal(saved.track,9);assert(saved.offset>.3);
