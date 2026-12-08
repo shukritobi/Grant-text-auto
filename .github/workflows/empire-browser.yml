@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - 'tests/empire-browser.mjs'
+      - 'endgame.js'
+      - 'index.html'
+      - 'endgame.css'
+      - 'expansion.js'
       - '.github/workflows/empire-browser.yml'
 permissions:
   contents: read
