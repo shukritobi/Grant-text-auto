@@ -75,7 +75,7 @@ for(const width of [390,1280]){
   assert.equal(await page.locator('.empire-nav button').count(),5);assert(await page.locator('.empire-balance').isVisible());assert.equal(await page.locator('.empire-nav button').evaluateAll(bs=>new Set(bs.map(b=>Math.round(b.getBoundingClientRect().top))).size),1);
  });
  await check(width+'px: property ownership, tier unlock, rent and resale',async()=>{
-  await switchView(page,'PROPERTIES');assert.equal(await page.locator('.property-photo svg').count(),6);if(artManifest)await loaded(page,'.property-photo .game-art',6);assert.equal(await page.locator('.empire-paging').count(),0);
+  await switchView(page,'PROPERTIES');assert.equal(await page.locator('.property-photo svg').count(),0);if(artManifest){await loaded(page,'.property-photo .game-art',6);assert(await page.locator('.property-photo').evaluateAll(ns=>ns.every(n=>n.childElementCount===1&&n.firstElementChild.tagName==='IMG')))}assert.equal(await page.locator('.empire-paging').count(),0);
   for(let i=0;i<5;i++)await clickText(page,'#empireContent','Buy property');
   let st=await snap(page);assert.equal(st.empire.owned.length,5);
   assert((await page.locator('#empireContent').innerText()).includes('12 unlocked'));
@@ -102,7 +102,7 @@ for(const width of [390,1280]){
   await page.locator('#empireContent select').selectOption('4');
   await clickText(page,'#empireContent','Purchase loadout');await clickText(page,'#empireContent','Power rating 0/5');
   const next=await snap(page);assert.equal(next.empire.weapon,4);assert.equal(next.empire.upgrades[4][0],1);assert.equal(next.gun,before.gun);
-  if(artManifest){await loaded(page,'.weapon-table .game-art');await loaded(page,'#empireContent img[src*="/armor/"]')}else assert(await page.locator('.weapon-table svg').isVisible());
+  assert.equal(await page.locator('.weapon-table svg').count(),0);if(artManifest){await loaded(page,'.weapon-table .game-art');await loaded(page,'#empireContent img[src*="/armor/"]');assert.equal(await page.locator('.weapon-table > *').count(),1)}
  });
  await check(width+'px: heist success, failure, costs, three-member cap',async()=>{
   await page.evaluate(()=>{s.empire.influence=100;s.empire.wins=40;s.hour=3;render()});
