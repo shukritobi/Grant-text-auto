@@ -12,3 +12,5 @@
 
 /* Generated artwork only: one image per card; no legacy illustrations. */
 .property-photo:empty,.weapon-table:empty{display:none}.property-card:has(.property-photo:empty){grid-template-columns:minmax(0,1fr)}.property-photo{min-width:0;aspect-ratio:16/9;align-self:center}.property-photo .game-art{width:100%;height:100%;object-fit:cover;display:block}.weapon-table .game-art{width:100%;height:auto;display:block}.property-card{grid-template-rows:auto auto auto;align-content:start;row-gap:5px}.property-card h3{align-self:end}.property-card p{align-self:start}
+
+.empire-extra-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:-5px 0 12px}.empire-extra-nav .small{min-height:36px;padding:5px 1px;font-size:clamp(8px,1.8vw,11px);white-space:normal;overflow-wrap:anywhere}.empire-extra-nav .active{border-color:#c4e879;color:#c4e879}.skill-row progress{width:100%;accent-color:#c4e879}.gang-report{border-color:#c98b9b}.gang-report h2{color:#ff9dac}.empire-card>.empire-card{margin:6px 0}.empire-card input:not([type=checkbox]){width:100%;box-sizing:border-box}

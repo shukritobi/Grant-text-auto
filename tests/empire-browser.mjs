@@ -107,7 +107,7 @@ for(const width of [390,1280]){
  await check(width+'px: heist success, failure, costs, three-member cap',async()=>{
   await page.evaluate(()=>{s.empire.influence=100;s.empire.wins=40;s.hour=3;render()});
   await switchView(page,'HEISTS');
-  assert.equal(await page.locator('#empireContent select option').count(),12);
+  assert.equal(await page.locator('#empireContent select option').count(),14);
   await page.locator('#empireContent select').selectOption('11');if(artManifest){await loaded(page,'#empireContent img[src*="/heists/"]');await loaded(page,'.crew-art-row .game-art',18)}
   for(let i=0;i<3;i++)await page.locator('#empireContent input[type=checkbox]').nth(i).check();
   await page.locator('#empireContent input[type=checkbox]').nth(3).click();
